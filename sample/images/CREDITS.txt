@@ -1,0 +1,9 @@
+写真はすべて Unsplash（https://unsplash.com）の無料ライセンス（Unsplash License）の写真。2026/12/26 に「license=free」で検索して取得。見本用の仮の写真で、サロン様の実際の写真に差し替える前提。
+hero.jpg      https://unsplash.com/photos/ (photo-1695527081848-1e46c06e6458) サロンで髪を整える女性
+staff1.jpg    photo-1607503873903-c5e95f80d7b9 黒のクルーネックシャツを着た女性
+staff2.jpg    photo-1757744705465-ea08b0ddc38a 紺色のセーターを着た笑顔の青年
+s1.jpg        photo-1667619354716-5e73c7804fd0 長い髪の女性（グレイヘア）
+s2.jpg        photo-1605980625600-88b46abafa8d 白髪と黒髪の人（ウェーブ）
+s3.jpg        photo-1519362909365-f8591adb630e 丸い眼鏡をかけた女性（ショート）
+s4.jpg        photo-1499557354967-2b2d8910bcca woman in black top（ボブ）
+product.jpg   photo-1597931752949-98c74b5b159f 白いテーブルの上に白いボトル

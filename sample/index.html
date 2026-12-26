@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ja">
+<head><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hair room SAMPLE｜白髪を活かす、大人のための美容室（見本）</title>
+<meta name="description" content="白髪を隠すだけでなく、活かす。大人のための美容室（見本）。">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Serif+JP:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--main:#3f5a52;--accent:#a7b8a8;--bg:#f3f5f1;--text:#26302c}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:120px}
+body{margin:0;background:#fff;color:var(--text);font-family:"Noto Sans JP","Hiragino Sans",sans-serif;line-height:1.85;letter-spacing:.03em}
+img{max-width:100%;display:block}a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:88px 0}section.tint{background:var(--bg)}
+.en{font-size:.72rem;letter-spacing:.3em;color:var(--accent);text-transform:uppercase;margin:0}
+h2{font-family:"Noto Serif JP",serif;font-weight:500;font-size:clamp(1.5rem,3.4vw,2.1rem);line-height:1.5;margin:.3em 0 .9em;white-space:pre-line}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--main);color:#fff;text-decoration:none;padding:12px 26px;border-radius:999px;font-weight:700;font-size:.9rem}
+.btn.line{background:#06c755}.btn.ghost{background:#fff;color:var(--main);border:1px solid var(--main)}
+.btn .ic{width:20px;height:20px;background:currentColor}
+/* 上の帯：予約・LINE・ショップを常に（SHIMA・Lond） */
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.95);backdrop-filter:blur(6px);border-bottom:1px solid rgba(0,0,0,.06)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:10px}
+header .logo{font-family:"Noto Serif JP",serif;font-size:1.15rem;letter-spacing:.12em;text-decoration:none;white-space:nowrap}
+header nav{display:flex;gap:18px;font-size:.82rem}header nav a{text-decoration:none}
+header .acts{display:flex;gap:8px}header .acts .btn{padding:8px 16px;font-size:.8rem}
+@media(max-width:860px){header nav{display:none}header .acts{display:none}}
+.bar{display:none}
+@media(max-width:860px){.bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:1px solid rgba(0,0,0,.08);padding:8px;gap:8px}.bar .btn{flex:1;justify-content:center;padding:12px 6px}body{padding-bottom:66px}}
+/* 1 写真＋選ばれる理由 */
+.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;color:#fff;background:linear-gradient(135deg,var(--main),var(--accent))}
+.hero img.bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15),rgba(0,0,0,.68))}
+.hero .wrap{position:relative;z-index:1;padding-bottom:64px;width:100%}
+.hero .area{font-size:.85rem;letter-spacing:.1em;opacity:.9}
+.hero h1{font-family:"Noto Serif JP",serif;font-weight:500;font-size:clamp(2rem,5.6vw,3.4rem);line-height:1.35;margin:.2em 0 .3em;white-space:pre-line}
+.hero p.why{font-size:1rem;margin:0 0 24px;max-width:620px}
+.hero .btns{display:flex;gap:10px;flex-wrap:wrap}
+/* 2 初めての方へ（chocoZAP） */
+.first .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.first .card{background:#fff;border-radius:20px;padding:28px 22px;text-align:center}
+.first .card .ic{width:56px;height:56px;margin-bottom:10px}
+.first .card b{display:block;font-size:1.05rem}.first .card .big{font-family:"Noto Serif JP",serif;font-size:1.6rem;color:var(--main);display:block;margin:.2em 0}
+.first .card p{margin:0;font-size:.85rem}
+@media(max-width:760px){.first .cards{grid-template-columns:1fr}}
+/* 3 悩みから選ぶメニュー（界） */
+.need .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.need a.card{display:block;text-decoration:none;background:var(--bg);border-radius:20px;padding:26px 18px;text-align:center;border:1px solid transparent}
+.need a.card:hover{border-color:var(--accent)}
+.need .card .ic{width:60px;height:60px;margin-bottom:10px}
+.need .card b{display:block;font-size:1rem;white-space:pre-line;line-height:1.5}
+.need .card .menu{display:block;font-size:.8rem;opacity:.75;margin-top:6px}
+.need .card .price{display:block;font-family:"Noto Serif JP",serif;color:var(--main);font-size:1.15rem;margin-top:8px}
+@media(max-width:760px){.need .cards{grid-template-columns:repeat(2,1fr)}}
+.more{text-align:center;margin-top:28px}
+/* 4 スタイリスト（GARDEN） */
+.staff .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px}
+.staff .card{background:#fff;border-radius:20px;overflow:hidden}
+.staff .photo{aspect-ratio:1/1;background:linear-gradient(135deg,var(--accent),var(--main))}
+.staff .photo img{width:100%;height:100%;object-fit:cover}
+.staff .tx{padding:18px 20px 22px}.staff .role{font-size:.75rem;color:var(--accent);letter-spacing:.15em}
+.staff .name{font-family:"Noto Serif JP",serif;font-size:1.2rem;margin:.1em 0 .4em}
+.staff .tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}.staff .tags span{background:var(--bg);border-radius:999px;padding:2px 10px;font-size:.75rem}
+.staff .msg{font-size:.85rem;margin:0 0 14px}
+/* 5 スタイル写真 */
+.gallery .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.gallery .grid div{aspect-ratio:3/4;border-radius:14px;overflow:hidden;position:relative;background:linear-gradient(160deg,var(--bg),var(--accent))}
+.gallery .grid div:nth-child(even){background:linear-gradient(160deg,var(--accent),var(--main))}
+.gallery .grid img{width:100%;height:100%;object-fit:cover}
+.gallery .grid span{position:absolute;left:10px;bottom:10px;background:rgba(255,255,255,.9);border-radius:999px;padding:2px 10px;font-size:.75rem}
+@media(max-width:760px){.gallery .grid{grid-template-columns:repeat(2,1fr)}}
+/* 6 お客様の声 */
+.voices .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.voices .card{background:#fff;border-radius:20px;padding:24px;font-size:.9rem}.voices .who{font-size:.78rem;opacity:.7}
+@media(max-width:760px){.voices .cards{grid-template-columns:1fr}}
+/* 7 オリジナル商品（BASE） */
+.shop .box{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;background:var(--bg);border-radius:28px;padding:40px}
+.shop .img{aspect-ratio:1/1;border-radius:20px;overflow:hidden;background:linear-gradient(135deg,#fff,var(--accent))}.shop .img img{width:100%;height:100%;object-fit:cover}
+.shop .price{font-family:"Noto Serif JP",serif;font-size:1.3rem;color:var(--main)}
+@media(max-width:760px){.shop .box{grid-template-columns:1fr;padding:24px}}
+/* 8 店舗情報（ブルーボトル） */
+.info .grid{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.info .row{display:flex;gap:14px;padding:14px 0;border-top:1px solid rgba(0,0,0,.1)}
+.info .row .ic{width:28px;height:28px;margin-top:2px}.info .row b{display:block;font-size:.8rem;color:var(--accent)}
+.info .map{border-radius:20px;overflow:hidden;min-height:300px;background:var(--bg)}
+.info .map iframe{width:100%;height:100%;min-height:300px;border:0}
+@media(max-width:760px){.info .grid{grid-template-columns:1fr}}
+/* 9 LINEと予約 */
+.last{background:var(--main);color:#fff;text-align:center}.last h2{color:#fff}.last .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.last .btn.ghost{background:transparent;color:#fff;border-color:#fff}
+footer{background:#2b2622;color:rgba(255,255,255,.7);text-align:center;padding:36px 0;font-size:.78rem}
+/* メニュー表 */
+.price-list .cat{margin-bottom:40px}.price-list h3{font-family:"Noto Serif JP",serif;font-weight:500;display:flex;align-items:center;gap:10px;border-bottom:2px solid var(--main);padding-bottom:8px}
+.price-list .item{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px dashed rgba(0,0,0,.15)}
+.price-list .item small{display:block;opacity:.7;font-size:.78rem}.price-list .p{white-space:nowrap;font-weight:700}
+.note{font-size:.75rem;opacity:.7}
+.js .fx{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}.js .fx.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.js .fx{opacity:1;transform:none;transition:none}}
+.ic{display:inline-block;width:48px;height:48px;background:var(--main);-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat;flex:none}
+.ic-sunset{--m:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M6%2034h36M12%2034a12%2012%200%200%201%2024%200M24%2010v5M10%2018l3%203M38%2018l-3%203M14%2040h20%22/%3E%3C/svg%3E")}
+.ic-pillow{--m:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%226%22%20y%3D%2214%22%20width%3D%2236%22%20height%3D%2220%22%20rx%3D%228%22/%3E%3Cpath%20d%3D%22M14%2022c3-2%207-2%2010%200s7%202%2010%200%22/%3E%3C/svg%3E")}
+.ic-cap{--m:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M8%2030a16%2016%200%200%201%2032%200z%22/%3E%3Cpath%20d%3D%22M8%2030h34l-2%204H10z%22/%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2213%22%20r%3D%221.5%22/%3E%3C/svg%3E")}
+.ic-talk{--m:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M6%2012h20v12H14l-5%204v-4H6z%22/%3E%3Cpath%20d%3D%22M30%2018h12v12h-3v4l-5-4h-8v-6%22/%3E%3C/svg%3E")}
+.ic-shampoo{--m:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%2215%22%20y%3D%2216%22%20width%3D%2218%22%20height%3D%2226%22%20rx%3D%224%22/%3E%3Cpath%20d%3D%22M20%2016v-5h8v5M24%2011V6h8%22/%3E%3Ccircle%20cx%3D%2236%22%20cy%3D%2224%22%20r%3D%222%22/%3E%3Ccircle%20cx%3D%2239%22%20cy%3D%2231%22%20r%3D%221.5%22/%3E%3C/svg%3E")}
+.ic-dry{--m:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M24%206c6%209%2010%2015%2010%2021a10%2010%200%200%201-20%200c0-6%204-12%2010-21z%22/%3E%3Cpath%20d%3D%22M14%2040l20-20%22/%3E%3C/svg%3E")}
+.ic-nose{--m:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M24%208c-2%208-6%2016-6%2022a6%206%200%200%200%2012%200%22/%3E%3Cpath%20d%3D%22M34%2020c3%202%205%205%205%209M38%2014c4%203%206%208%206%2013%22/%3E%3C/svg%3E")}
+.ic-leaf{--m:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M10%2038C10%2018%2022%208%2040%208c0%2018-10%2030-30%2030z%22/%3E%3Cpath%20d%3D%22M10%2038l16-16%22/%3E%3C/svg%3E")}
+.ic-drop{--m:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M24%206c7%2010%2012%2017%2012%2024a12%2012%200%200%201-24%200c0-7%205-14%2012-24z%22/%3E%3Cpath%20d%3D%22M18%2031a6%206%200%200%200%206%206%22/%3E%3C/svg%3E")}
+.ic-flower{--m:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%224%22/%3E%3Cpath%20d%3D%22M24%2020c-4-8%204-12%200-14M28%2024c8-4%2012%204%2014%200M24%2028c4%208-4%2012%200%2014M20%2024c-8%204-12-4-14%200%22/%3E%3C/svg%3E")}
+.ic-shower{--m:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M10%2010h14a8%208%200%200%201%208%208v2%22/%3E%3Cpath%20d%3D%22M24%2020h16%22/%3E%3Cpath%20d%3D%22M26%2026l-2%204M32%2026v4M38%2026l2%204M28%2034l-2%204M36%2034l2%204%22/%3E%3C/svg%3E")}
+.ic-towel{--m:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%2210%22%20y%3D%228%22%20width%3D%2228%22%20height%3D%2232%22%20rx%3D%223%22/%3E%3Cpath%20d%3D%22M10%2030h28M10%2034h28%22/%3E%3C/svg%3E")}
+.ic-mist{--m:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%2218%22%20y%3D%2218%22%20width%3D%2212%22%20height%3D%2224%22%20rx%3D%223%22/%3E%3Cpath%20d%3D%22M20%2018v-6h8v6M28%2012h4%22/%3E%3Cpath%20d%3D%22M36%208l4-2M37%2012h5M36%2016l4%202%22/%3E%3C/svg%3E")}
+.ic-dryer{--m:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%2218%22%20r%3D%2210%22/%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%2218%22%20r%3D%223%22/%3E%3Cpath%20d%3D%22M28%2014h12v8H28M16%2028l-2%2014h6l2-14%22/%3E%3C/svg%3E")}
+.ic-shield{--m:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M24%206l14%206v10c0%2010-6%2016-14%2020-8-4-14-10-14-20V12z%22/%3E%3Cpath%20d%3D%22M18%2024l4%204%208-8%22/%3E%3C/svg%3E")}
+.ic-arrow{--m:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M8%2024h30M30%2016l8%208-8%208%22/%3E%3C/svg%3E")}
+.ic-scissors{--m:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2234%22%20r%3D%226%22/%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2214%22%20r%3D%226%22/%3E%3Cpath%20d%3D%22M17%2017l25%2017M17%2031l25-17%22/%3E%3C/svg%3E")}
+.ic-color{--m:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M14%2040c-4-4-4-10%200-14L28%2012l8%208-14%2014c-2%202-5%203-8%206z%22/%3E%3Cpath%20d%3D%22M28%2012l4-4%208%208-4%204%22/%3E%3Cpath%20d%3D%22M8%2042c2-2%204-2%206-2%22/%3E%3C/svg%3E")}
+.ic-curl{--m:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M10%2010c10%200%2010%208%200%208s-10%208%200%208%2010%208%200%208%22/%3E%3Cpath%20d%3D%22M26%2010c10%200%2010%208%200%208s-10%208%200%208%2010%208%200%208%22/%3E%3C/svg%3E")}
+.ic-spa{--m:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M24%2038c-8-4-14-10-14-18%206%200%2011%203%2014%208%203-5%208-8%2014-8%200%208-6%2014-14%2018z%22/%3E%3Cpath%20d%3D%22M24%2028V10%22/%3E%3C/svg%3E")}
+.ic-clock{--m:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%2216%22/%3E%3Cpath%20d%3D%22M24%2014v10l7%205%22/%3E%3C/svg%3E")}
+.ic-yen{--m:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2224%22%20r%3D%2216%22/%3E%3Cpath%20d%3D%22M17%2015l7%209%207-9M24%2024v11M18%2027h12M18%2032h12%22/%3E%3C/svg%3E")}
+.ic-chat{--m:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M8%2012h32v20H20l-8%206v-6H8z%22/%3E%3Cpath%20d%3D%22M16%2022h16%22/%3E%3C/svg%3E")}
+.ic-map{--m:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M24%2042s-12-12-12-22a12%2012%200%200%201%2024%200c0%2010-12%2022-12%2022z%22/%3E%3Ccircle%20cx%3D%2224%22%20cy%3D%2220%22%20r%3D%224%22/%3E%3C/svg%3E")}
+.ic-bag{--m:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M10%2016h28l-2%2024H12z%22/%3E%3Cpath%20d%3D%22M18%2016v-4a6%206%200%200%201%2012%200v4%22/%3E%3C/svg%3E")}
+.ic-star{--m:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M24%206l5%2011%2012%201-9%208%203%2012-11-6-11%206%203-12-9-8%2012-1z%22/%3E%3C/svg%3E")}
+</style>
+<script>
+document.documentElement.classList.add('js');
+addEventListener('DOMContentLoaded',function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('section .wrap > *').forEach(function(el){el.classList.add('fx');io.observe(el)});});
+</script>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="index.html">hair room SAMPLE</a>
+<nav><a href="index.html#first">初めての方へ</a><a href="index.html#menu">メニュー</a><a href="index.html#staff">スタッフ</a><a href="index.html#shop">オンラインショップ</a><a href="index.html#info">アクセス</a></nav>
+<div class="acts"><a class="btn" href="#"><span class="ic ic-clock"></span>Web予約</a><a class="btn line" href="#"><span class="ic ic-chat"></span>LINE</a><a class="btn ghost shop" href="#"><span class="ic ic-bag"></span>SHOP</a></div></div></header>
+
+<section class="hero" data-core="最初の画面" style="padding:0"><img class="bgimg" src="images/hero.jpg" alt="" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='">
+<div class="wrap"><p class="area">○○駅 徒歩3分（見本）</p><h1>白髪を、隠すより
+活かす大人の美容室。</h1><p class="why">白髪の量や生え方を見て、ぼかす・活かす・染めるを一緒に決めます。</p>
+<div class="btns"><a class="btn" href="#"><span class="ic ic-clock"></span>Web予約</a><a class="btn line" href="#"><span class="ic ic-chat"></span>LINE</a></div></div></section>
+
+<section class="tint first" id="first"><div class="wrap"><p class="en">For first visit</p><h2>初めての方へ</h2>
+<div class="cards"><div class="card"><span class="ic ic-yen"></span><b>料金の目安</b><span class="big">¥8,800〜</span><p>カット＋白髪ぼかしカラー</p></div><div class="card"><span class="ic ic-clock"></span><b>かかる時間</b><span class="big">約2時間</span><p>カット＋カラーの場合</p></div><div class="card"><span class="ic ic-chat"></span><b>カウンセリング</b><span class="big">無料</span><p>白髪の悩みを、まずはお聞きします</p></div></div></div></section>
+
+<section class="need" id="menu" data-core="メニューの入口"><div class="wrap"><p class="en">Menu</p><h2>髪の悩みから選ぶ</h2>
+<div class="cards"><a class="card" href="menu.html"><span class="ic ic-color"></span><b>白髪が
+目立ってきた</b><span class="menu">白髪ぼかしカラー</span><span class="price">¥6,600〜</span></a><a class="card" href="menu.html"><span class="ic ic-star"></span><b>白髪を
+活かしたい</b><span class="menu">グレイヘア移行サポート</span><span class="price">¥9,900〜</span></a><a class="card" href="menu.html"><span class="ic ic-curl"></span><b>うねり・
+パサつきが気になる</b><span class="menu">髪質改善トリートメント</span><span class="price">¥5,500〜</span></a><a class="card" href="menu.html"><span class="ic ic-spa"></span><b>頭皮から
+整えたい</b><span class="menu">ヘッドスパ</span><span class="price">¥4,400〜</span></a></div>
+<p class="more"><a class="btn ghost" href="menu.html">メニューと料金をすべて見る</a></p><p class="note">※料金はすべて見本です。</p></div></section>
+
+<section class="tint staff" id="staff"><div class="wrap"><p class="en">Stylist</p><h2>スタイリスト</h2>
+<div class="cards"><div class="card"><div class="photo"><img src="images/staff1.jpg" alt="" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='"></div><div class="tx"><span class="role">OWNER STYLIST</span><p class="name">山田 花子（見本）</p>
+<div class="tags"><span>白髪ぼかし</span><span>ショート</span></div><p class="msg">白髪の悩みは、人それぞれ。生え方を見て、一番楽な方法を一緒に考えます。</p><a class="btn ghost" href="#">指名して予約</a></div></div><div class="card"><div class="photo"><img src="images/staff2.jpg" alt="" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='"></div><div class="tx"><span class="role">STYLIST</span><p class="name">佐藤 太郎（見本）</p>
+<div class="tags"><span>グレイヘア</span><span>メンズ</span></div><p class="msg">染めない選択も大歓迎です。移行中の不安も、気軽にご相談ください。</p><a class="btn ghost" href="#">指名して予約</a></div></div></div></div></section>
+
+<section class="gallery"><div class="wrap"><p class="en">Style</p><h2>スタイル</h2>
+<div class="grid"><div><img src="images/s1.jpg" alt="" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='"><span>グレイヘア</span></div><div><img src="images/s2.jpg" alt="" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='"><span>白髪ぼかし</span></div><div><img src="images/s3.jpg" alt="" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='"><span>ショート</span></div><div><img src="images/s4.jpg" alt="" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='"><span>ボブ</span></div></div></div></section>
+
+
+
+<section class="shop" id="shop"><div class="wrap"><div class="box"><div class="img"><img src="images/product.jpg" alt="" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='"></div>
+<div><p class="en">Online shop</p><h2>おうちでも、同じケアを。</h2><p>サロンで使っている白髪ケアシャンプーを、オンラインショップ（BASE）で購入できます。</p><p class="price">オリジナル シャンプー（見本）　¥3,300（税込）</p>
+<a class="btn" href="#"><span class="ic ic-bag"></span>BASEで購入する</a></div></div></div></section>
+
+<section class="tint info" id="info"><div class="wrap"><p class="en">Access</p><h2>店舗情報</h2><div class="grid"><div>
+<div class="row"><span class="ic ic-map"></span><div><b>住所</b>東京都○○区○○ 1-2-3（見本）<br>○○駅 東口から徒歩3分</div></div>
+<div class="row"><span class="ic ic-clock"></span><div><b>営業時間</b>平日 10:00〜19:00／土日祝 9:00〜18:00</div></div>
+<div class="row"><span class="ic ic-star"></span><div><b>定休日</b>毎週火曜日</div></div>
+<div class="row"><span class="ic ic-yen"></span><div><b>駐車場・お支払い</b>近くにコインパーキングあり／カード・電子マネー可</div></div>
+</div></div></div></section>
+
+<section class="last"><div class="wrap"><p class="en" style="color:rgba(255,255,255,.7)">Reserve</p><h2>白髪の悩み、まずは相談から。</h2><p>カウンセリングだけでも大丈夫です。</p>
+<div class="btns"><a class="btn ghost" href="#">Web予約</a><a class="btn line" href="#">LINEで友だち追加</a></div></div></section>
+<footer>hair room SAMPLE　東京都○○区○○ 1-2-3（見本）<br>&copy; 2026 hair room SAMPLE</footer>
+<div class="bar"><a class="btn" href="#"><span class="ic ic-clock"></span>Web予約</a><a class="btn line" href="#"><span class="ic ic-chat"></span>LINE</a></div>
+</body></html>
