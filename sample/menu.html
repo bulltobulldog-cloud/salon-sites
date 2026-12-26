@@ -1,6 +1,7 @@
 <!doctype html>
 <html lang="ja">
-<head><meta name="robots" content="noindex">
+<head>
+<meta name="robots" content="noindex">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>メニューと料金｜hair room SAMPLE（見本）</title>
@@ -43,6 +44,25 @@ header .acts{display:flex;gap:8px}header .acts .btn{padding:8px 16px;font-size:.
 .first .card b{display:block;font-size:1.05rem}.first .card .big{font-family:"Noto Serif JP",serif;font-size:1.6rem;color:var(--main);display:block;margin:.2em 0}
 .first .card p{margin:0;font-size:.85rem}
 @media(max-width:760px){.first .cards{grid-template-columns:1fr}}
+.first .offer{margin:22px auto 0;max-width:720px;background:#fff;border:1.5px dashed var(--accent);border-radius:16px;padding:14px 20px;text-align:center;font-size:.95rem}
+.first .offer small{white-space:nowrap;font-size:.8em;opacity:.75;margin-left:4px}
+.first .offer b{display:inline-block;background:var(--main);color:#fff;border-radius:999px;padding:1px 12px;font-size:.75rem;margin-right:10px;vertical-align:2px}
+/* こだわり（美容室の自社HPで多い「◯つのこだわり」） */
+.points .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.points .card{border:1px solid rgba(0,0,0,.08);border-radius:20px;padding:24px 20px;position:relative}
+.points .no{position:absolute;top:14px;right:18px;font-family:"Noto Serif JP",serif;color:var(--accent);font-size:1.4rem}
+.points .card .ic{width:44px;height:44px;margin-bottom:8px}
+.points .card b{display:block;font-size:1rem;line-height:1.5;margin-bottom:6px}.points .card p{margin:0;font-size:.85rem}
+@media(max-width:900px){.points .cards{grid-template-columns:repeat(2,1fr)}}
+/* よくある質問 */
+.faq .list{max-width:840px}
+.faq details{background:#fff;border-radius:14px;margin-bottom:10px;padding:0 20px}
+.faq summary{cursor:pointer;list-style:none;padding:16px 28px 16px 0;font-weight:700;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"Q";color:var(--accent);font-family:"Noto Serif JP",serif;margin-right:10px}
+.faq summary::after{content:"+";position:absolute;right:0;top:14px;font-size:1.3rem;color:var(--main)}
+.faq details[open] summary::after{content:"−"}
+.faq details p{margin:0;padding:0 0 18px;font-size:.9rem}
 /* 3 悩みから選ぶメニュー（界） */
 .need .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .need a.card{display:block;text-decoration:none;background:var(--bg);border-radius:20px;padding:26px 18px;text-align:center;border:1px solid transparent}
@@ -92,7 +112,7 @@ footer{background:#2b2622;color:rgba(255,255,255,.7);text-align:center;padding:3
 /* メニュー表 */
 .price-list .cat{margin-bottom:40px}.price-list h3{font-family:"Noto Serif JP",serif;font-weight:500;display:flex;align-items:center;gap:10px;border-bottom:2px solid var(--main);padding-bottom:8px}
 .price-list .item{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px dashed rgba(0,0,0,.15)}
-.price-list .item small{display:block;opacity:.7;font-size:.78rem}.price-list .p{white-space:nowrap;font-weight:700}
+.price-list .item small{display:block;opacity:.7;font-size:.78rem}.price-list .item em{display:inline-block;font-style:normal;font-size:.72rem;background:var(--bg);border-radius:999px;padding:0 10px;margin-top:4px}.price-list .p{white-space:nowrap;font-weight:700}
 .note{font-size:.75rem;opacity:.7}
 .js .fx{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}.js .fx.in{opacity:1;transform:none}
 body{word-break:auto-phrase;line-break:strict}
@@ -108,6 +128,9 @@ section{padding:56px 0}
 .staff .photo{aspect-ratio:auto;height:100%;min-height:190px}
 .staff .tx{padding:14px 14px 16px}.staff .name{font-size:1.05rem}.staff .msg{font-size:.8rem}
 .shop .img{aspect-ratio:4/3}.shop .box{gap:18px}
+.first .offer{text-align:left;font-size:.88rem;padding:12px 16px}.first .offer b{display:table;margin:0 0 4px}
+.points .cards{gap:10px}.points .card{padding:18px 14px}.points .card b{font-size:.9rem}.points .card p{font-size:.78rem}.points .no{top:10px;right:12px;font-size:1.1rem}.points .card .ic{width:36px;height:36px}
+.faq details{padding:0 16px}.faq summary{font-size:.92rem}
 }
 @media(prefers-reduced-motion:reduce){.js .fx{opacity:1;transform:none;transition:none}}
 .ic{display:inline-block;width:48px;height:48px;background:var(--main);-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat;flex:none}
@@ -150,7 +173,7 @@ document.querySelectorAll('section .wrap > *').forEach(function(el){el.classList
 <div class="acts"><a class="btn" href="#"><span class="ic ic-clock"></span>Web予約</a><a class="btn line" href="#"><span class="ic ic-chat"></span>LINE</a><a class="btn ghost shop" href="#"><span class="ic ic-bag"></span>SHOP</a></div></div></header>
 
 <section class="price-list"><div class="wrap"><p class="en">Menu &amp; Price</p><h2>メニューと料金</h2>
-<div class="cat"><h3><span class="ic ic-scissors"></span>カット</h3><div class="item"><div>カット<small>シャンプー・ブロー込み</small></div><span class="p">¥4,400</span></div><div class="item"><div>前髪カット<small></small></div><span class="p">¥1,100</span></div></div><div class="cat"><h3><span class="ic ic-color"></span>カラー</h3><div class="item"><div>白髪ぼかしカラー<small>根元から全体を明るくなじませる</small></div><span class="p">¥6,600〜</span></div><div class="item"><div>グレイヘア移行サポート<small>ハイライトで白髪との境目をぼかす</small></div><span class="p">¥9,900〜</span></div><div class="item"><div>リタッチ（根元のみ）<small></small></div><span class="p">¥4,950</span></div></div><div class="cat"><h3><span class="ic ic-curl"></span>トリートメント</h3><div class="item"><div>髪質改善トリートメント<small>うねり・パサつきに</small></div><span class="p">¥5,500〜</span></div></div><div class="cat"><h3><span class="ic ic-spa"></span>ヘッドスパ</h3><div class="item"><div>ヘッドスパ 30分<small>頭皮の汚れを落として、すっきり</small></div><span class="p">¥4,400</span></div></div>
+<div class="cat"><h3><span class="ic ic-scissors"></span>カット</h3><div class="item"><div>カット<small>シャンプー・ブロー込み</small><em>目安 約45分</em></div><span class="p">¥4,400</span></div><div class="item"><div>前髪カット<small></small></div><span class="p">¥1,100</span></div></div><div class="cat"><h3><span class="ic ic-color"></span>カラー</h3><div class="item"><div>白髪ぼかしカラー<small>根元から全体を明るくなじませる</small><em>目安 約90分</em></div><span class="p">¥6,600〜</span></div><div class="item"><div>グレイヘア移行サポート<small>ハイライトで白髪との境目をぼかす</small><em>目安 約2時間</em></div><span class="p">¥9,900〜</span></div><div class="item"><div>リタッチ（根元のみ）<small></small><em>目安 約60分</em></div><span class="p">¥4,950</span></div></div><div class="cat"><h3><span class="ic ic-curl"></span>トリートメント</h3><div class="item"><div>髪質改善トリートメント<small>うねり・パサつきに</small><em>目安 約60分</em></div><span class="p">¥5,500〜</span></div></div><div class="cat"><h3><span class="ic ic-spa"></span>ヘッドスパ</h3><div class="item"><div>ヘッドスパ 30分<small>頭皮の汚れを落として、すっきり</small></div><span class="p">¥4,400</span></div></div>
 <p class="note">※料金はすべて税込・見本です。</p></div></section>
 <section class="last"><div class="wrap"><h2>白髪の悩み、まずは相談から。</h2><div class="btns"><a class="btn ghost" href="#">Web予約</a></div></div></section>
 <footer>hair room SAMPLE　東京都○○区○○ 1-2-3（見本）<br>&copy; 2026 hair room SAMPLE</footer>
