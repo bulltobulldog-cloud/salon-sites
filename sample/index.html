@@ -174,7 +174,30 @@ section{padding:56px 0}
 .points .cards{gap:10px}.points .card{padding:18px 14px}.points .card b{font-size:.9rem}.points .card p{font-size:.78rem}.points .no{top:10px;right:12px;font-size:1.1rem}.points .card .ic{width:36px;height:36px}
 .faq details{padding:0 16px}.faq summary{font-size:.92rem}
 }
-@media(prefers-reduced-motion:reduce){.js .fx{opacity:1;transform:none;transition:none}}
+/* 流れる写真の帯（strip） */
+.strip{--g:14px;padding:0 0 88px;overflow:hidden;background:var(--bg)}.strip .track{display:flex;gap:14px;width:max-content}
+.strip .set{display:flex;gap:14px}.strip img{height:240px;width:auto;border-radius:16px;display:block}
+@media(max-width:760px){.strip{--g:10px;padding-bottom:56px}.strip img{height:150px;border-radius:12px}.strip .track,.strip .set{gap:10px}}
+/* 動き（content.json の motion.class を "mv" にすると動く。空なら控えめ） */
+@keyframes kb{from{transform:scale(1)}to{transform:scale(1.12)}}
+@keyframes flowx{to{transform:translateX(calc(-50% - var(--g)/2))}}
+@keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+@keyframes sway{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.hero{overflow:hidden}.hero .sl{opacity:0}
+.mv .hero img.bgimg{transition:opacity 1.4s ease;animation:kb 8s ease-out both}
+.mv .hero img.bgimg.off{opacity:0}.mv .hero img.sl.on{opacity:1}
+.mv .hero .wrap>*{animation:up .9s ease both}.mv .hero .area{animation-delay:.2s}.mv .hero h1{animation-delay:.4s}.mv .hero .why{animation-delay:.75s}.mv .hero .btns{animation-delay:1s}
+.mv .strip .track{animation:flowx 48s linear infinite}
+.mv.js2 .it{opacity:0;transform:translateY(28px);transition:opacity .7s ease var(--d,0s),transform .7s ease var(--d,0s)}.mv.js2 .it.in{opacity:1;transform:none}
+.mv.js2 .gallery .ph img,.mv.js2 .space .grid img,.mv.js2 .staff .photo img{transform:scale(1.18);transition:transform 1.8s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+.mv.js2 .in .ph img,.mv.js2 .space .in img,.mv.js2 .in .photo img{transform:none}
+.space .grid>div{overflow:hidden;border-radius:16px}
+.mv.js2 .compare tbody tr{opacity:0;transition:opacity .6s ease var(--d,0s)}.mv.js2 .compare tbody tr.in{opacity:1}
+.mv.js2 .flow li{border-top-color:transparent;position:relative}.mv.js2 .flow li::after{content:"";position:absolute;left:0;top:-2px;height:2px;width:0;background:var(--main);transition:width .7s ease var(--d,0s)}.mv.js2 .flow li.in::after{width:100%}
+.mv .shop .img{overflow:hidden}.mv .shop .img img{animation:sway 6s ease-in-out infinite;scale:1.08}
+@media(hover:hover){.mv a.card,.mv .points .card{transition:opacity .7s ease var(--d,0s),transform .35s ease,box-shadow .35s ease}.mv a.card:hover{transform:translateY(-6px);box-shadow:0 12px 28px rgba(0,0,0,.10)}
+.mv.js2 .gallery .in .ph:hover img{transform:scale(1.06);transition:transform .6s ease}}
+@media(prefers-reduced-motion:reduce){.js .fx,.mv.js2 .it,.mv.js2 .compare tbody tr{opacity:1;transform:none;transition:none}.mv *,.mv *::before,.mv *::after{animation:none!important;transition:none!important}.mv.js2 img{transform:none!important}.mv .hero .wrap>*{opacity:1}.mv.js2 .flow li::after{width:100%}.strip{overflow-x:auto}}
 .ic{display:inline-block;width:48px;height:48px;background:var(--main);-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat;flex:none}
 .ic-sunset{--m:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M6%2034h36M12%2034a12%2012%200%200%201%2024%200M24%2010v5M10%2018l3%203M38%2018l-3%203M14%2040h20%22/%3E%3C/svg%3E")}
 .ic-pillow{--m:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%226%22%20y%3D%2214%22%20width%3D%2236%22%20height%3D%2220%22%20rx%3D%228%22/%3E%3Cpath%20d%3D%22M14%2022c3-2%207-2%2010%200s7%202%2010%200%22/%3E%3C/svg%3E")}
@@ -207,22 +230,34 @@ section{padding:56px 0}
 document.documentElement.classList.add('js');
 addEventListener('DOMContentLoaded',function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
 document.querySelectorAll('.mnav a').forEach(function(a){a.addEventListener('click',function(){a.closest('details').open=false})});
-document.querySelectorAll('section .wrap > *').forEach(function(el){el.classList.add('fx');io.observe(el)});});
+var mv=document.body.classList.contains('mv');
+if(mv){document.body.classList.add('js2');
+document.querySelectorAll('.cards,.gallery .grid,.space .grid,.flow ol,.compare tbody,.faq details,.info .grid>div').forEach(function(g){
+[].forEach.call(g.matches('details')?[g]:g.children,function(el,i){el.style.setProperty('--d',(i%4)*.13+'s');if(el.tagName!='TR')el.classList.add('it');io.observe(el)})});
+var still=matchMedia('(prefers-reduced-motion:reduce)').matches,h=document.querySelector('.hero'),v=h&&h.querySelector('video');
+if(v&&still){v.pause()}
+var im=h?[].slice.call(h.querySelectorAll('img.bgimg')):[];
+if(im.length>1&&!v&&!still){var n=0;setInterval(function(){if(document.hidden)return;var nx=(n+1)%im.length;if(!im[nx].complete)return;
+im[n].classList.remove('on');if(n==0)im[0].classList.add('off');
+im[nx].style.animation='none';im[nx].offsetWidth;im[nx].style.animation='';if(nx==0)im[0].classList.remove('off');else im[nx].classList.add('on');n=nx},5000)}}
+document.querySelectorAll('section .wrap > *').forEach(function(el){if(mv&&(el.closest('.hero')||el.matches('.cards,.grid,ol,table')))return;el.classList.add('fx');io.observe(el)});});
 </script>
 </head>
-<body>
+<body class="mv">
 <header><div class="wrap"><a class="logo" href="index.html">hair room SAMPLE</a>
 <nav><a href="index.html#first">初めての方へ</a><a href="menu.html">メニュー・料金</a><a href="index.html#points">こだわり</a><a href="index.html#staff">スタッフ</a><a href="index.html#faq">よくある質問</a><a href="index.html#shop">オンラインショップ</a><a href="index.html#info">アクセス</a></nav>
 <div class="acts"><a class="btn" href="#"><span class="ic ic-clock"></span>Web予約</a><a class="btn line" href="#"><span class="ic ic-chat"></span>LINE</a><a class="btn ghost shop" href="#"><span class="ic ic-bag"></span>SHOP</a></div>
 <details class="mnav"><summary aria-label="メニューを開く"><i></i><i></i><i></i></summary><div><a href="index.html#first">初めての方へ</a><a href="menu.html">メニュー・料金</a><a href="index.html#points">こだわり</a><a href="index.html#staff">スタッフ</a><a href="index.html#faq">よくある質問</a><a href="index.html#shop">オンラインショップ</a><a href="index.html#info">アクセス</a></div></details></div></header>
 
-<section class="hero" data-core="最初の画面" style="padding:0"><img class="bgimg" src="images/hero.jpg" alt="" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='">
+<section class="hero" data-core="最初の画面" style="padding:0"><img class="bgimg" src="images/hero.jpg" alt="" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='"><img class="bgimg sl" src="images/hero2.jpg" alt="" loading="lazy"><img class="bgimg sl" src="images/hero3.jpg" alt="" loading="lazy">
 <div class="wrap"><p class="area">○○駅 徒歩3分（見本）</p><h1>白髪を、隠すより
 活かす大人の美容室。</h1><p class="why">白髪の量や生え方を見て、ぼかす・活かす・染めるを一緒に決めます。</p>
 <div class="btns"><a class="btn" href="#"><span class="ic ic-clock"></span>Web予約</a><a class="btn line" href="#"><span class="ic ic-chat"></span>LINE</a></div></div></section>
 <section class="band tint first" id="first"><div class="wrap"><p class="en">For first visit</p><h2>初めての方へ</h2>
 <div class="cards"><div class="card"><span class="ic ic-yen"></span><b>料金の目安</b><span class="big">¥11,000〜</span><p>カット＋白髪ぼかしカラー</p></div><div class="card"><span class="ic ic-chat"></span><b>予約の方法</b><span class="big">Web・LINE</span><p>ページのボタンから、すぐ予約できます</p></div><div class="card"><span class="ic ic-talk"></span><b>カウンセリング</b><span class="big">施術の前に</span><p>白髪の悩みを、まずはお聞きします</p></div></div>
 <p class="offer"><b>初回特典</b>カット＋白髪ぼかしカラー ¥9,900<small>（通常 ¥11,000）</small></p></div></section>
+<section class="strip" aria-label="お店の写真"><div class="track"><div class="set"><img src="images/st1.jpg" alt="受付"><img src="images/s2.jpg" alt="白髪ぼかし"><img src="images/st2.jpg" alt="鏡と席"><img src="images/s1.jpg" alt="グレイヘア"><img src="images/st3.jpg" alt="シャンプー"><img src="images/s3.jpg" alt="ショート"><img src="images/st4.jpg" alt="席"><img src="images/s4.jpg" alt="ボブ"></div><div class="set" aria-hidden="true"><img src="images/st1.jpg" alt=""><img src="images/s2.jpg" alt=""><img src="images/st2.jpg" alt=""><img src="images/s1.jpg" alt=""><img src="images/st3.jpg" alt=""><img src="images/s3.jpg" alt=""><img src="images/st4.jpg" alt=""><img src="images/s4.jpg" alt=""></div></div></section>
+
 <section class="band need" id="menu" data-core="メニューの入口"><div class="wrap"><p class="en">Menu</p><h2>髪の悩みから選ぶ</h2>
 <div class="cards"><a class="card" href="menu.html"><span class="ic ic-color"></span><b>白髪が
 目立ってきた</b><span class="menu">白髪ぼかしカラー</span><span class="price">¥6,600〜</span></a><a class="card" href="menu.html"><span class="ic ic-star"></span><b>白髪を
