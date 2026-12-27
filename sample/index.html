@@ -83,7 +83,7 @@ header .mnav{display:block}.mnav summary{list-style:none;cursor:pointer;width:44
 .staff .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px}
 .staff .card{background:#fff;border-radius:20px;overflow:hidden}
 .staff .photo{aspect-ratio:1/1;background:linear-gradient(135deg,var(--accent),var(--main))}
-.staff .photo img{width:100%;height:100%;object-fit:cover}
+.staff .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 15%}
 .staff .tx{padding:18px 20px 22px}.staff .role{font-size:.75rem;color:var(--soft);letter-spacing:.15em}
 .staff .name{font-family:"Noto Serif JP",serif;font-size:1.2rem;margin:.1em 0 .4em}
 .staff .tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}.staff .tags span{background:var(--bg);border-radius:999px;padding:2px 10px;font-size:.75rem}
@@ -186,6 +186,8 @@ section{padding:56px 0}
 @keyframes sway{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
 .hero{overflow:hidden}.hero .sl{opacity:0}
 .hero video.bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1s ease}.hero video.on{opacity:1}
+/* パソコンの大きい画面：横長になりすぎると上下が切れて顔が欠けるため、幅に合わせて高さも伸ばす（画面からはみ出さない範囲） */
+@media(min-width:761px){.hero.wide{min-height:max(78vh,min(52vw,100vh - 65px))}}
 /* スマホ：動画がある時は、上に正方形で広く見せ、文字はその下に置く（縦長に切ると、人が近く見えるため） */
 @media(max-width:760px){.hero.wide{min-height:0;background:var(--main);padding-top:calc(100vw - 56px)!important}.hero.wide .bgimg{height:100vw!important;object-position:50% 50%!important}.hero.wide::after{height:100vw;bottom:auto;background:linear-gradient(180deg,rgba(0,0,0,.06),rgba(0,0,0,0) 40%,rgba(0,0,0,0) 62%,var(--main))}.hero.wide .wrap{padding-bottom:36px}.hero.wide h1{font-size:1.75rem}.hero.wide .btn:not(.line){background:#fff;color:var(--main)}}
 .gallery .ph,.space .grid>div{position:relative}video.lz{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s ease}video.lz.on{opacity:1}.gallery .ph>span{z-index:1}
@@ -255,6 +257,7 @@ addEventListener('DOMContentLoaded',function(){var io=new IntersectionObserver(f
 document.querySelectorAll('.mnav a').forEach(function(a){a.addEventListener('click',function(){a.closest('details').open=false})});
 var mv=document.body.classList.contains('mv');
 if(mv){document.body.classList.add('js2');
+document.querySelectorAll('.strip .set').forEach(function(t){var o=[].slice.call(t.children),w=Math.max(screen.width,innerWidth),n=0;while(o.length&&t.scrollWidth<w&&n++<6)o.forEach(function(f){var c=f.cloneNode(true);c.setAttribute('aria-hidden','true');t.appendChild(c)});if(o.length)t.parentNode.style.animationDuration=48*t.children.length/o.length+'s'});
 document.querySelectorAll('.cards,.gallery .grid,.space .grid,.flow ol,.compare tbody,.faq details,.info .grid>div').forEach(function(g){
 [].forEach.call(g.matches('details')?[g]:g.children,function(el,i){el.style.setProperty('--d',(i%4)*.13+'s');if(el.tagName!='TR')el.classList.add('it');io.observe(el)})});
 var still=matchMedia('(prefers-reduced-motion:reduce)').matches,h=document.querySelector('.hero'),v=h&&h.querySelector('video');
@@ -287,7 +290,7 @@ document.querySelectorAll('section .wrap > *').forEach(function(el){if(mv&&(el.c
 <details class="mnav"><summary aria-label="メニューを開く"><i></i><i></i><i></i></summary><div><a href="index.html#first">初めての方へ</a><a href="menu.html">メニュー・料金</a><a href="index.html#points">こだわり</a><a href="index.html#staff">スタッフ</a><a href="index.html#faq">よくある質問</a><a href="index.html#shop">オンラインショップ</a><a href="index.html#info">アクセス</a></div></details></div></header>
 <main>
 
-<section class="hero wide" data-core="最初の画面" style="padding:0"><img width="1280" height="720" fetchpriority="high" class="bgimg" src="images/hero-poster.jpg" alt="大きな鏡と席が並ぶ店内で準備をするスタイリスト（イメージ）" style="object-position:50% 50%" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='"><video class="bgimg" autoplay muted loop playsinline aria-hidden="true"><source media="(max-width:760px)" src="images/hero-sp.mp4" type="video/mp4"><source src="images/hero-pc.mp4" type="video/mp4"></video>
+<section class="hero wide" data-core="最初の画面" style="padding:0"><img width="1280" height="720" fetchpriority="high" class="bgimg" src="images/hero-poster.jpg" alt="大きな鏡と席が並ぶ店内で準備をするスタイリスト（イメージ）" style="object-position:50% 0%" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='"><video class="bgimg" style="object-position:50% 0%" autoplay muted loop playsinline aria-hidden="true"><source media="(max-width:760px)" src="images/hero-sp.mp4" type="video/mp4"><source src="images/hero-pc.mp4" type="video/mp4"></video>
 <div class="wrap"><p class="area">○○駅 徒歩3分の美容室（見本）</p><h1>白髪を、隠すより
 活かす大人の美容室。</h1><p class="why">白髪の量や生え方を見て、ぼかす・活かす・染めるを一緒に決めます。</p>
 <div class="btns"><a class="btn" href="#"><span class="ic ic-clock"></span>Web予約</a><a class="btn line" href="#"><span class="ic ic-chat"></span>LINE</a></div></div></section>
@@ -313,7 +316,7 @@ document.querySelectorAll('section .wrap > *').forEach(function(el){if(mv&&(el.c
 
 
 <section class="band tint staff" id="staff"><div class="wrap"><p class="en">Stylist</p><h2>スタイリスト</h2>
-<div class="cards"><div class="card"><div class="photo"><img width="700" height="700" loading="lazy" src="images/staff1.jpg" alt="OWNER STYLIST 山田 花子（見本）" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='"></div><div class="tx"><span class="role">OWNER STYLIST</span><p class="name">山田 花子（見本）</p>
+<div class="cards"><div class="card"><div class="photo"><img width="700" height="824" loading="lazy" src="images/staff1.jpg" alt="OWNER STYLIST 山田 花子（見本）" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='"></div><div class="tx"><span class="role">OWNER STYLIST</span><p class="name">山田 花子（見本）</p>
 <div class="tags"><span>白髪ぼかし</span><span>ショート</span></div><p class="msg">白髪の悩みは、人それぞれ。生え方を見て、一番楽な方法を一緒に考えます。</p><a class="btn ghost" href="#">指名して予約</a></div></div><div class="card"><div class="photo"><img width="700" height="700" loading="lazy" src="images/staff2.jpg" alt="STYLIST 佐藤 太郎（見本）" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='"></div><div class="tx"><span class="role">STYLIST</span><p class="name">佐藤 太郎（見本）</p>
 <div class="tags"><span>グレイヘア</span><span>メンズ</span></div><p class="msg">染めない選択も大歓迎です。移行中の不安も、気軽にご相談ください。</p><a class="btn ghost" href="#">指名して予約</a></div></div></div></div></section>
 <section class="band space" id="space"><div class="wrap"><p class="en">Space</p><h2>席の間が広い、静かな店内</h2><p class="lead">となりを気にせず、髪のことをゆっくり相談できます。</p>
