@@ -15,7 +15,7 @@ img{max-width:100%;display:block}a{color:inherit}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
 section{padding:88px 0}section.tint{background:var(--bg)}
 .en{font-size:.72rem;letter-spacing:.3em;color:var(--soft);text-transform:uppercase;margin:0}
-h2{font-family:"Noto Serif JP",serif;font-weight:500;font-size:clamp(1.5rem,3.4vw,2.1rem);line-height:1.5;margin:.3em 0 .9em;white-space:pre-line}
+h2,.price-list h1{font-family:"Noto Serif JP",serif;font-weight:500;font-size:clamp(1.5rem,3.4vw,2.1rem);line-height:1.5;margin:.3em 0 .9em;white-space:pre-line}
 .btn{display:inline-flex;align-items:center;gap:8px;background:var(--main);color:#fff;text-decoration:none;padding:12px 26px;border-radius:999px;font-weight:700;font-size:.9rem}
 .btn.line{background:#06c755}.btn.ghost{background:#fff;color:var(--main);border:1px solid var(--main)}
 .btn .ic{width:20px;height:20px;background:currentColor}
@@ -80,7 +80,8 @@ header .mnav{display:block}.mnav summary{list-style:none;cursor:pointer;width:44
 @media(max-width:760px){.need .cards{grid-template-columns:repeat(2,1fr)}}
 .more{text-align:center;margin-top:28px}
 /* 4 スタイリスト（GARDEN） */
-.staff .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px}
+.staff .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
+@media(min-width:761px) and (max-width:899px){.staff .cards{grid-template-columns:1fr 1fr}}
 .staff .card{background:#fff;border-radius:20px;overflow:hidden}
 .staff .photo{aspect-ratio:1/1;background:linear-gradient(135deg,var(--accent),var(--main))}
 .staff .photo img{width:100%;height:100%;object-fit:cover;object-position:50% 15%}
