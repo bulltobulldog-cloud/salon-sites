@@ -63,7 +63,7 @@ header .mnav{display:block}.mnav summary{list-style:none;cursor:pointer;width:44
 /* よくある質問 */
 .faq .list{max-width:840px}
 .faq details{background:#fff;border-radius:14px;margin-bottom:10px;padding:0 20px}
-.faq summary{cursor:pointer;list-style:none;padding:16px 28px 16px 0;font-weight:700;position:relative}
+.faq summary{cursor:pointer;list-style:none;padding:16px 28px 16px 0;font-weight:700;position:relative;display:flex;align-items:baseline}
 .faq summary::-webkit-details-marker{display:none}
 .faq summary::before{content:"Q";color:var(--soft);font-family:"Noto Serif JP",serif;margin-right:10px}
 .faq summary::after{content:"+";position:absolute;right:0;top:14px;font-size:1.3rem;color:var(--main)}
@@ -158,7 +158,6 @@ footer{background:#2b2622;color:rgba(255,255,255,.7);text-align:center;padding:3
 /* 段の背景は build.py が交互に付ける（tint）。カードの色はそれに合わせる */
 .band .card,.band details,.band.shop .box{background:var(--bg)}.band.tint .card,.band.tint details,.band.tint.shop .box{background:#fff}
 .price-list .pick{background:var(--bg);border-radius:16px;padding:16px 20px;margin:0 0 36px;font-size:.92rem}.price-list .pick b{display:block;color:var(--main)}
-body{word-break:auto-phrase;line-break:strict}
 @media(max-width:760px){
 section{padding:56px 0}
 .first .card{display:grid;grid-template-columns:52px 1fr;gap:4px 14px;text-align:left;align-items:center;padding:18px 18px;border-radius:16px}
@@ -240,7 +239,7 @@ section{padding:56px 0}
 .tp-facts{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 26px}.tp-facts div{background:#fff;border-radius:14px;padding:12px 20px}.tp-facts dt{font-size:.78rem;opacity:.75}.tp-facts dd{margin:0;font-weight:700}
 .tp-btns{display:flex;flex-wrap:wrap;gap:10px}
 section.tp{padding:56px 0;background:#fff}section.tp.tp-t{background:var(--bg)}.tp .wrap>p{max-width:760px;white-space:pre-line}.tp h2{margin-top:0}
-.tp-check{list-style:none;padding:0;margin:0;display:grid;gap:10px;max-width:760px}.tp-check li{background:#fff;border-radius:12px;padding:12px 18px}.tp-check li::before{content:"✓";color:var(--main);font-weight:700;margin-right:10px}
+.tp-check{list-style:none;padding:0;margin:0;display:grid;gap:10px;max-width:760px}.tp-check li{display:flex;align-items:baseline;background:#fff;border-radius:12px;padding:12px 18px}.tp-check li::before{content:"✓";color:var(--main);font-weight:700;margin-right:10px}
 .tp-steps{padding:0;margin:18px 0 0;list-style:none;counter-reset:s;display:grid;gap:12px;max-width:760px}.tp-steps li{counter-increment:s;background:#fff;border-radius:14px;padding:16px 20px}.tp-steps li b::before{content:counter(s) ". "}.tp-steps p{margin:4px 0 0}
 .tp-note{font-size:.8rem;opacity:.8}.tp-qa{max-width:760px;border-top:1px solid rgba(0,0,0,.12);padding:16px 0}.tp-qa h3{font-size:1rem;margin:0 0 6px}.tp-qa p{margin:0}
 .tp-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}.tp-card{background:#fff;border-radius:16px;overflow:hidden}.tp-card img{width:100%;aspect-ratio:4/5;object-fit:cover}.tp-card>div{padding:16px 18px}.tp-card p{margin:4px 0 0}
@@ -283,7 +282,7 @@ document.querySelectorAll('section .wrap > *').forEach(function(el){if(mv&&(el.c
 <meta property="og:image" content="https://bulltobulldog-cloud.github.io/salon-sites/sample/images/hero-poster.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "hair room SAMPLE", "item": "https://bulltobulldog-cloud.github.io/salon-sites/sample/"}, {"@type": "ListItem", "position": 2, "name": "○○駅でグレイヘアに移行したい方へ", "item": "https://bulltobulldog-cloud.github.io/salon-sites/sample/gray-hair.html"}]}]}</script>
-</head>
+<style>body{word-break:keep-all;overflow-wrap:break-word;line-break:strict;text-wrap:pretty}h1,h2,h3{text-wrap:balance}x-n{white-space:nowrap}@media(max-width:760px){x-s{display:inline-block}}</style></head>
 <body class="mv">
 <header><div class="wrap"><a class="logo" href="index.html">hair room SAMPLE</a>
 <nav><a href="index.html#first">初めての方へ</a><a href="menu.html">メニュー・料金</a><a href="index.html#points">こだわり</a><a href="index.html#staff">スタッフ</a><a href="index.html#faq">よくある質問</a><a href="index.html#shop">オンラインショップ</a><a href="index.html#info">アクセス</a></nav>
@@ -291,23 +290,23 @@ document.querySelectorAll('section .wrap > *').forEach(function(el){if(mv&&(el.c
 <details class="mnav"><summary aria-label="メニューを開く"><i></i><i></i><i></i></summary><div><a href="index.html#first">初めての方へ</a><a href="menu.html">メニュー・料金</a><a href="index.html#points">こだわり</a><a href="index.html#staff">スタッフ</a><a href="index.html#faq">よくある質問</a><a href="index.html#shop">オンラインショップ</a><a href="index.html#info">アクセス</a></div></details></div></header>
 <main>
 <section class="tp-hero"><div class="wrap"><div class="tp-in"><div><p class="tp-crumb"><a href="index.html">hair room SAMPLE</a> ＞ グレイヘア移行サポート</p>
-<h1>白髪染めをやめる
-途中も、きれいに。
-グレイヘア移行サポート</h1><p class="tp-answer">ハイライトで白髪との境目をぼかしながら、白髪を活かした大人のグレイヘアに少しずつ近づけます。</p>
+<h1><x-j>白髪染めを<wbr>やめる
+途中も、<wbr>きれいに。
+グレイヘア移行サポート</x-j></h1><p class="tp-answer"><x-j>ハイライトで<wbr>白髪との<wbr>境目を<wbr>ぼかしながら、<wbr>白髪を<wbr>活かした<wbr>大人の<wbr>グレイヘアに<wbr>少しずつ近づけます。</x-j></p>
 <dl class="tp-facts"><div><dt>料金</dt><dd>¥9,900〜</dd></div><div><dt>時間</dt><dd>約2時間</dd></div></dl>
-<div class="tp-btns"><a class="btn " href="#">Web予約</a><a class="btn line" href="#">LINEで相談する</a></div></div><div class="tp-img"><img width="540" height="720" fetchpriority="high" src="images/gray.jpg" alt="グレイヘアのショートスタイル"><video class="lz" src="images/gray.mp4" muted loop playsinline preload="none" aria-hidden="true"></video></div></div></div></section>
-<section class="tp"><div class="wrap"><h2>一番つらいのは、やめたあとの数か月</h2><p>白髪染めをやめると、染めた髪と白い根元が同時に見える時期があります。この時期の見た目を整えられると、続けやすくなります。</p></div></section>
-<section class="tp tp-t"><div class="wrap"><h2>こんな迷いはありませんか</h2><ul class="tp-check"><li>やめたいけれど、途中の見た目が不安</li><li>老けて見えないか心配</li><li>どのくらいの期間がかかるか知りたい</li></ul></div></section>
-<section class="tp"><div class="wrap"><h2>途中でやめたくなる理由</h2><p>染めた色が濃いほど、伸びてきた白髪との差が目立ちます。その差を小さくしないまま待つと、途中で染め直したくなります。</p></div></section>
-<section class="tp tp-t"><div class="wrap"><h2>移行の進め方</h2><p></p><ol class="tp-steps"><li><b>今の色と白髪の量を見る</b><p>必要な回数の目安をお伝えします。</p></li><li><b>ハイライトで境目をぼかす</b><p>白髪に近い明るい筋を入れます。</p></li><li><b>形とツヤを整える</b><p>カットとお手入れで、整った印象にします。</p></li></ol></div></section>
+<div class="tp-btns"><a class="btn " href="#">Web予約</a><a class="btn line" href="#"><x-j>LINEで<wbr>相談する</x-j></a></div></div><div class="tp-img"><img width="540" height="720" fetchpriority="high" src="images/gray.jpg" alt="グレイヘアのショートスタイル"><video class="lz" src="images/gray.mp4" muted loop playsinline preload="none" aria-hidden="true"></video></div></div></div></section>
+<section class="tp"><div class="wrap"><h2><x-j>一番つらいのは、<wbr>やめた<wbr>あとの<wbr>数か月</x-j></h2><p><x-j><x-s>白髪染めを<wbr>やめると、<wbr>染めた<wbr>髪と<wbr>白い<wbr>根元が<wbr>同時に<wbr>見える<wbr>時期が<wbr>あります。</x-s><x-s>この<wbr>時期の<wbr>見た<wbr>目を<wbr>整えられると、<wbr>続けやすくなります。</x-s></x-j></p></div></section>
+<section class="tp tp-t"><div class="wrap"><h2><x-j>こんな<wbr>迷いは<wbr>ありませんか</x-j></h2><ul class="tp-check"><li><x-j>やめたいけれど、<wbr>途中の<wbr>見た<wbr>目が<wbr>不安</x-j></li><li><x-j>老けて<wbr>見えないか<wbr>心配</x-j></li><li><x-j>どの<wbr>くらいの<wbr>期間が<wbr>かかるか<wbr>知りたい</x-j></li></ul></div></section>
+<section class="tp"><div class="wrap"><h2><x-j>途中で<wbr>やめたくなる<wbr>理由</x-j></h2><p><x-j><x-s>染めた<wbr>色が<wbr>濃いほど、<wbr>伸びてきた<wbr>白髪との<wbr>差が<wbr>目立ちます。</x-s><x-s>その<wbr>差を<wbr>小さくしないまま<wbr>待つと、<wbr>途中で<wbr>染め直したくなります。</x-s></x-j></p></div></section>
+<section class="tp tp-t"><div class="wrap"><h2><x-j>移行の<wbr>進め方</x-j></h2><p></p><ol class="tp-steps"><li><b><x-j>今の<wbr>色と<wbr>白髪の<wbr>量を<wbr>見る</x-j></b><p><x-j>必要な<wbr>回数の<wbr>目安を<wbr>お伝えします。</x-j></p></li><li><b><x-j>ハイライトで<wbr>境目を<wbr>ぼかす</x-j></b><p><x-j>白髪に<wbr>近い<wbr>明るい<wbr>筋を<wbr>入れます。</x-j></p></li><li><b><x-j>形と<wbr>ツヤを<wbr>整える</x-j></b><p><x-j>カットと<wbr>お手入れで、<wbr>整った<wbr>印象に<wbr>します。</x-j></p></li></ol></div></section>
 
-<section class="tp"><div class="wrap"><h2>先に知っておいてほしいこと</h2><p>ハイライトは髪に負担がかかります。傷みが強い場合は、先に髪の状態を整えることをおすすめします。</p></div></section>
-<section class="tp tp-t"><div class="wrap"><h2>仕上がりの例</h2><div class="tp-cards"><div class="tp-card"><img width="600" height="800" src="images/s1.jpg" alt="グレイヘアに移行した仕上がり" loading="lazy"><div><b>白髪染めをやめたい</b><p>グレイヘア移行サポート</p><p class="tp-note">¥9,900〜</p></div></div></div><p class="tp-note">※写真はイメージ、料金は見本です。カットは別料金です。</p></div></section>
-<section class="tp"><div class="wrap"><h2>よくある質問</h2><div class="tp-qa"><h3>1回で終わりますか？</h3><p>1回で終わらないことが多いです。回数は、今の髪色と白髪の量で変わります。</p></div><div class="tp-qa"><h3>どのくらいの期間がかかりますか？</h3><p>髪の長さと、今の髪色で変わります。短い髪の方が、早く切り替えやすいです。目安はカウンセリングでお伝えします。</p></div><div class="tp-qa"><h3>髪は傷みませんか？</h3><p>ハイライトは髪に負担がかかります。髪の状態を見て、明るくする範囲や回数を調整します。</p></div></div></section>
-<section class="tp tp-t"><div class="wrap"><h2>このページの担当</h2><div class="tp-au"><img width="700" height="700" loading="lazy" src="images/staff2.jpg" alt="佐藤 太郎（見本）"><div><b>佐藤 太郎（見本）</b><span>スタイリスト／グレイヘア・メンズが得意</span><p>染めない選択も大歓迎です。途中の見た目が不安な方も、気軽にご相談ください。</p></div></div></div></section>
-<section class="tp"><div class="wrap"><h2>あわせて読む</h2><ul class="tp-links"><li><a href="shiraga-bokashi.html">伸びた根元が、気になりにくい。白髪ぼかしカラー</a></li><li><a href="kamishitsu.html">朝の広がりが気になる方へ。髪質改善トリートメント</a></li></ul>
-<div class="tp-btns"><a class="btn " href="#">Web予約</a><a class="btn line" href="#">LINEで相談する</a></div></div></section>
+<section class="tp"><div class="wrap"><h2><x-j>先に<wbr>知って<wbr>おいてほしい<wbr>こと</x-j></h2><p><x-j><x-s>ハイライトは<wbr>髪に<wbr>負担が<wbr>かかります。</x-s><x-s>傷みが<wbr>強い<wbr>場合は、<wbr>先に<wbr>髪の<wbr>状態を<wbr>整える<wbr>ことを<wbr>おすすめします。</x-s></x-j></p></div></section>
+<section class="tp tp-t"><div class="wrap"><h2><x-j>仕上がりの<wbr>例</x-j></h2><div class="tp-cards"><div class="tp-card"><img width="600" height="800" src="images/s1.jpg" alt="グレイヘアに移行した仕上がり" loading="lazy"><div><b><x-j>白髪染めを<wbr>やめたい</x-j></b><p>グレイヘア移行サポート</p><p class="tp-note">¥9,900〜</p></div></div></div><p class="tp-note"><x-j><x-s>※写真は<wbr>イメージ、<wbr>料金は<wbr>見本です。</x-s><x-s>カットは<wbr>別料金です。</x-s></x-j></p></div></section>
+<section class="tp"><div class="wrap"><h2><x-j>よく<wbr>ある<wbr>質問</x-j></h2><div class="tp-qa"><h3><x-j>1回で<wbr>終わりますか？</x-j></h3><p><x-j><x-s>1回で<wbr>終わらない<wbr>ことが<wbr>多いです。</x-s><x-s>回数は、<wbr>今の<wbr>髪色と<wbr>白髪の<wbr>量で<wbr>変わります。</x-s></x-j></p></div><div class="tp-qa"><h3><x-j>どの<wbr>くらいの<wbr>期間が<wbr>かかりますか？</x-j></h3><p><x-j><x-s>髪の<wbr>長さと、<wbr>今の<wbr>髪色で<wbr>変わります。</x-s><x-s>短い<wbr>髪の<wbr>方が、<wbr>早く<wbr>切り<wbr>替えやすいです。</x-s><x-s>目安は<wbr>カウンセリングで<wbr>お伝えします。</x-s></x-j></p></div><div class="tp-qa"><h3><x-j>髪は<wbr>傷みませんか？</x-j></h3><p><x-j><x-s>ハイライトは<wbr>髪に<wbr>負担が<wbr>かかります。</x-s><x-s>髪の<wbr>状態を<wbr>見て、<wbr>明るく<wbr>する<wbr>範囲や<wbr>回数を<wbr>調整します。</x-s></x-j></p></div></div></section>
+<section class="tp tp-t"><div class="wrap"><h2><x-j>この<wbr>ページの<wbr>担当</x-j></h2><div class="tp-au"><img width="700" height="700" loading="lazy" src="images/staff2.jpg" alt="佐藤 太郎（見本）"><div><b><x-j>佐藤 太郎<wbr>（見本）</x-j></b><span><x-j>スタイリスト／<wbr><x-n>グレイヘア・メンズが</x-n><wbr>得意</x-j></span><p><x-j><x-s>染めない<wbr>選択も<wbr>大歓迎です。</x-s><x-s>途中の<wbr>見た<wbr>目が<wbr>不安な<wbr>方も、<wbr>気軽に<wbr>ご相談ください。</x-s></x-j></p></div></div></div></section>
+<section class="tp"><div class="wrap"><h2><x-j>あわせて<wbr>読む</x-j></h2><ul class="tp-links"><li><a href="shiraga-bokashi.html"><x-j><x-s>伸びた<wbr>根元が、<wbr>気になりにくい。</x-s><x-s>白髪ぼかし<wbr>カラー</x-s></x-j></a></li><li><a href="kamishitsu.html"><x-j><x-s>朝の<wbr>広がりが<wbr>気になる方へ。</x-s><x-s>髪質改善トリートメント</x-s></x-j></a></li></ul>
+<div class="tp-btns"><a class="btn " href="#">Web予約</a><a class="btn line" href="#"><x-j>LINEで<wbr>相談する</x-j></a></div></div></section>
 </main>
-<footer>hair room SAMPLE　東京都○○区○○ 1-2-3（見本）<br>&copy; 2026 hair room SAMPLE</footer>
+<footer><x-j>hair room SAMPLE　東京都○○区○○ 1-2-3<wbr>（見本）</x-j><br>&copy; 2026 hair room SAMPLE</footer>
 <div class="bar"><a class="btn" href="#"><span class="ic ic-clock"></span>Web予約</a><a class="btn line" href="#"><span class="ic ic-chat"></span>LINE</a></div>
 </body></html>
