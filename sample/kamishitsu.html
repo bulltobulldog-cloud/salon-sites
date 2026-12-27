@@ -95,7 +95,7 @@ header .mnav{display:block}.mnav summary{list-style:none;cursor:pointer;width:44
 .gallery .ph{aspect-ratio:3/4;border-radius:14px;overflow:hidden;position:relative;background:linear-gradient(160deg,var(--bg),var(--accent))}
 .gallery .grid img{width:100%;height:100%;object-fit:cover}
 .gallery .ph span{position:absolute;left:10px;bottom:10px;background:rgba(255,255,255,.9);border-radius:999px;padding:2px 10px;font-size:.75rem}
-.gallery .q{display:block;font-weight:700;font-size:.9rem;line-height:1.55;margin:12px 0 4px}.gallery .d{display:block;font-size:.78rem;line-height:1.7;opacity:.8}
+.gallery .q{display:block;font-weight:700;font-size:.9rem;line-height:1.55;margin:12px 0 4px}.gallery .d{display:block;font-size:.8rem;line-height:1.7}.gallery .d b{font-size:.95rem;color:var(--main)}
 @media(max-width:760px){.gallery .grid{grid-template-columns:repeat(2,1fr);gap:20px 12px}}
 /* お悩みの問いかけ */
 .worries ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 24px}
@@ -176,9 +176,9 @@ section{padding:56px 0}
 }
 .demo{display:block;text-align:center;text-decoration:none;background:#fff;border-top:1px solid rgba(0,0,0,.12);padding:22px 20px;color:var(--main)}.demo b{display:block;text-decoration:underline;text-underline-offset:4px}.demo span{font-size:.8rem;color:var(--text);opacity:.8}
 /* 流れる写真の帯（strip） */
-.strip{--g:14px;padding:0 0 88px;overflow:hidden;background:var(--bg)}.strip .track{display:flex;gap:14px;width:max-content}
-.strip .set{display:flex;gap:14px}.strip img{height:240px;width:auto;border-radius:16px;display:block}
-@media(max-width:760px){.strip{--g:10px;padding-bottom:56px}.strip img{height:150px;border-radius:12px}.strip .track,.strip .set{gap:10px}}
+.strip{--g:14px;overflow:hidden}.strip .track{display:flex;gap:14px;width:max-content}
+.strip .set{display:flex;gap:14px}.strip figure{margin:0;width:210px}.strip img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:16px;display:block}.strip figcaption{font-size:.88rem;font-weight:700;margin-top:10px;text-align:center}
+@media(max-width:760px){.strip{--g:10px}.strip figure{width:150px}.strip img{border-radius:12px}.strip .track,.strip .set{gap:10px}}
 /* 動き（content.json の motion.class を "mv" にすると動く。空なら控えめ） */
 @keyframes kb{from{transform:scale(1)}to{transform:scale(1.12)}}
 @keyframes flowx{to{transform:translateX(calc(-50% - var(--g)/2))}}
@@ -186,11 +186,14 @@ section{padding:56px 0}
 @keyframes sway{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
 .hero{overflow:hidden}.hero .sl{opacity:0}
 .hero video.bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1s ease}.hero video.on{opacity:1}
+/* スマホ：動画がある時は、上に正方形で広く見せ、文字はその下に置く（縦長に切ると、人が近く見えるため） */
+@media(max-width:760px){.hero.wide{min-height:0;background:var(--main);padding-top:calc(100vw - 56px)!important}.hero.wide .bgimg{height:100vw!important;object-position:50% 50%!important}.hero.wide::after{height:100vw;bottom:auto;background:linear-gradient(180deg,rgba(0,0,0,.06),rgba(0,0,0,0) 40%,rgba(0,0,0,0) 62%,var(--main))}.hero.wide .wrap{padding-bottom:36px}.hero.wide h1{font-size:1.75rem}.hero.wide .btn:not(.line){background:#fff;color:var(--main)}}
 .gallery .ph,.space .grid>div{position:relative}video.lz{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s ease}video.lz.on{opacity:1}.gallery .ph>span{z-index:1}
 .mv .hero img.bgimg{transition:opacity 1.4s ease;animation:kb 8s ease-out both}
+@media(max-width:760px){.mv .hero.wide img.bgimg{animation:none}}
 .mv .hero img.bgimg.off{opacity:0}.mv .hero img.sl.on{opacity:1}
 .mv .hero .wrap>*{animation:up .9s ease both}.mv .hero .area{animation-delay:.2s}.mv .hero h1{animation-delay:.4s}.mv .hero .why{animation-delay:.75s}.mv .hero .btns{animation-delay:1s}
-.mv .strip .track{animation:flowx 48s linear infinite}
+.mv .strip .track{animation:flowx 48s linear infinite}.mv .strip .track:hover,.mv .strip .track:active{animation-play-state:paused}
 .mv.js2 .it{opacity:0;transform:translateY(28px);transition:opacity .7s ease var(--d,0s),transform .7s ease var(--d,0s)}.mv.js2 .it.in{opacity:1;transform:none}
 .mv.js2 .gallery .ph img,.mv.js2 .space .grid img,.mv.js2 .staff .photo img{transform:scale(1.18);transition:transform 1.8s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
 .mv.js2 .in .ph img,.mv.js2 .space .in img,.mv.js2 .in .photo img{transform:none}
@@ -295,7 +298,7 @@ document.querySelectorAll('section .wrap > *').forEach(function(el){if(mv&&(el.c
 <section class="tp tp-t"><div class="wrap"><h2>施術の進め方</h2><p></p><ol class="tp-steps"><li><b>原因を分ける</b><p>くせ、傷み、年齢による変化のどれが大きいかを見ます。</p></li><li><b>髪に合わせて選ぶ</b><p>使う薬剤と時間を決めます。</p></li><li><b>家での乾かし方を伝える</b><p>仕上がりを保ちやすい乾かし方をお伝えします。</p></li></ol></div></section>
 <section class="tp"><div class="wrap"><h2>縮毛矯正と、髪質改善の違い</h2><table class="tp-table"><thead><tr><th></th><th>縮毛矯正</th><th>髪質改善</th></tr></thead><tbody><tr><th>目的</th><td>くせをまっすぐに伸ばす</td><td>まとまりやすく整える</td></tr><tr><th>強いくせ</th><td>合う</td><td>まっすぐにはならない</td></tr><tr><th>合う方</th><td>くせそのものを伸ばしたい</td><td>広がり・パサつきが気になる</td></tr></tbody></table><p class="tp-note">※使う薬剤や髪の状態で変わります。どちらが合うかは、カウンセリングで一緒に決めます。</p></div></section>
 <section class="tp"><div class="wrap"><h2>縮毛矯正の方が合う場合</h2><p>強いくせをまっすぐにしたい方には、縮毛矯正の方が合います。どちらが合うかは、カウンセリングで一緒に決めます。</p></div></section>
-<section class="tp tp-t"><div class="wrap"><h2>仕上がりの例</h2><div class="tp-cards"><div class="tp-card"><img width="600" height="800" src="images/s4.jpg" alt="髪質改善トリートメントの仕上がり" loading="lazy"><div><b>広がりをおさえたい</b><p>カット＋髪質改善トリートメント</p><p class="tp-note">約1時間45分／¥9,900〜</p></div></div></div><p class="tp-note">※写真はイメージです。時間と料金は見本です。</p></div></section>
+<section class="tp tp-t"><div class="wrap"><h2>仕上がりの例</h2><div class="tp-cards"><div class="tp-card"><img width="600" height="800" src="images/s4.jpg" alt="髪質改善トリートメントの仕上がり" loading="lazy"><div><b>広がりをおさえたい</b><p>髪質改善トリートメント</p><p class="tp-note">¥5,500〜</p></div></div></div><p class="tp-note">※写真はイメージ、料金は見本です。カットは別料金です。</p></div></section>
 <section class="tp"><div class="wrap"><h2>よくある質問</h2><div class="tp-qa"><h3>どのくらい持ちますか？</h3><p>髪の状態とお手入れで変わります。次に来る時期の目安は、施術のあとにお伝えします。</p></div><div class="tp-qa"><h3>カラーと同じ日にできますか？</h3><p>髪の状態によります。予約の時に「カラーも希望」とお知らせください。</p></div><div class="tp-qa"><h3>家でのお手入れは必要ですか？</h3><p>乾かし方で、まとまり方が変わります。仕上げの時に、家でのやり方をお伝えします。</p></div></div></section>
 <section class="tp tp-t"><div class="wrap"><h2>このページの担当</h2><div class="tp-au"><img width="700" height="700" loading="lazy" src="images/staff1.jpg" alt="山田 花子（見本）"><div><b>山田 花子（見本）</b><span>オーナースタイリスト／白髪ぼかし・ショートが得意</span><p>広がりの理由は、くせ・傷み・年齢の変化でそれぞれ違います。先に理由を一緒に確かめます。</p></div></div></div></section>
 <section class="tp"><div class="wrap"><h2>あわせて読む</h2><ul class="tp-links"><li><a href="shiraga-bokashi.html">伸びた根元が、気になりにくい。白髪ぼかしカラー</a></li><li><a href="gray-hair.html">白髪染めをやめる途中も、きれいに。グレイヘア移行サポート</a></li></ul>
