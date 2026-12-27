@@ -5,15 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>○○駅の美容室｜白髪を活かす、大人のための美容室｜hair room SAMPLE（見本）</title>
 <meta name="description" content="○○駅から徒歩3分。白髪ぼかしとグレイヘアが得意な、大人のための美容室です。白髪の量や生え方を見て、活かす・ぼかす・染めるを一緒に決めます（見本）。">
+<link rel="icon" href="images/icon.svg">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Serif+JP:wght@500&display=swap" rel="stylesheet">
-<style>
-:root{--main:#3f5a52;--accent:#a7b8a8;--bg:#f3f5f1;--text:#26302c}
+<style>:where(img[height]){height:auto}
+:root{--soft:color-mix(in srgb,var(--main) 82%,#fff);--main:#3f5a52;--accent:#a7b8a8;--bg:#f3f5f1;--text:#26302c}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:120px}
 body{margin:0;background:#fff;color:var(--text);font-family:"Noto Sans JP","Hiragino Sans",sans-serif;line-height:1.85;letter-spacing:.03em}
 img{max-width:100%;display:block}a{color:inherit}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
 section{padding:88px 0}section.tint{background:var(--bg)}
-.en{font-size:.72rem;letter-spacing:.3em;color:var(--accent);text-transform:uppercase;margin:0}
+.en{font-size:.72rem;letter-spacing:.3em;color:var(--soft);text-transform:uppercase;margin:0}
 h2{font-family:"Noto Serif JP",serif;font-weight:500;font-size:clamp(1.5rem,3.4vw,2.1rem);line-height:1.5;margin:.3em 0 .9em;white-space:pre-line}
 .btn{display:inline-flex;align-items:center;gap:8px;background:var(--main);color:#fff;text-decoration:none;padding:12px 26px;border-radius:999px;font-weight:700;font-size:.9rem}
 .btn.line{background:#06c755}.btn.ghost{background:#fff;color:var(--main);border:1px solid var(--main)}
@@ -55,7 +56,7 @@ header .mnav{display:block}.mnav summary{list-style:none;cursor:pointer;width:44
 /* こだわり（美容室の自社HPで多い「◯つのこだわり」） */
 .points .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .points .card{border:1px solid rgba(0,0,0,.08);border-radius:20px;padding:24px 20px;position:relative}
-.points .no{position:absolute;top:14px;right:18px;font-family:"Noto Serif JP",serif;color:var(--accent);font-size:1.4rem}
+.points .no{position:absolute;top:14px;right:18px;font-family:"Noto Serif JP",serif;color:var(--soft);font-size:1.4rem}
 .points .card .ic{width:44px;height:44px;margin-bottom:8px}
 .points .card b{display:block;font-size:1rem;line-height:1.5;margin-bottom:6px}.points .card p{margin:0;font-size:.85rem}
 @media(max-width:900px){.points .cards{grid-template-columns:repeat(2,1fr)}}
@@ -64,7 +65,7 @@ header .mnav{display:block}.mnav summary{list-style:none;cursor:pointer;width:44
 .faq details{background:#fff;border-radius:14px;margin-bottom:10px;padding:0 20px}
 .faq summary{cursor:pointer;list-style:none;padding:16px 28px 16px 0;font-weight:700;position:relative}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::before{content:"Q";color:var(--accent);font-family:"Noto Serif JP",serif;margin-right:10px}
+.faq summary::before{content:"Q";color:var(--soft);font-family:"Noto Serif JP",serif;margin-right:10px}
 .faq summary::after{content:"+";position:absolute;right:0;top:14px;font-size:1.3rem;color:var(--main)}
 .faq details[open] summary::after{content:"−"}
 .faq details p{margin:0;padding:0 0 18px;font-size:.9rem}
@@ -83,7 +84,7 @@ header .mnav{display:block}.mnav summary{list-style:none;cursor:pointer;width:44
 .staff .card{background:#fff;border-radius:20px;overflow:hidden}
 .staff .photo{aspect-ratio:1/1;background:linear-gradient(135deg,var(--accent),var(--main))}
 .staff .photo img{width:100%;height:100%;object-fit:cover}
-.staff .tx{padding:18px 20px 22px}.staff .role{font-size:.75rem;color:var(--accent);letter-spacing:.15em}
+.staff .tx{padding:18px 20px 22px}.staff .role{font-size:.75rem;color:var(--soft);letter-spacing:.15em}
 .staff .name{font-family:"Noto Serif JP",serif;font-size:1.2rem;margin:.1em 0 .4em}
 .staff .tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}.staff .tags span{background:var(--bg);border-radius:999px;padding:2px 10px;font-size:.75rem}
 .staff .msg{font-size:.85rem;margin:0 0 14px}
@@ -138,7 +139,7 @@ header .mnav{display:block}.mnav summary{list-style:none;cursor:pointer;width:44
 /* 8 店舗情報（ブルーボトル） */
 .info .grid{display:grid;grid-template-columns:1fr 1fr;gap:32px}
 .info .row{display:flex;gap:14px;padding:14px 0;border-top:1px solid rgba(0,0,0,.1)}
-.info .row .ic{width:28px;height:28px;margin-top:2px}.info .row b{display:block;font-size:.8rem;color:var(--accent)}
+.info .row .ic{width:28px;height:28px;margin-top:2px}.info .row b{display:block;font-size:.8rem;color:var(--soft)}
 .info .map{border-radius:20px;overflow:hidden;min-height:300px;background:var(--bg)}
 .info .map iframe{width:100%;height:100%;min-height:300px;border:0}
 .info .grid>div:only-child{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
@@ -173,6 +174,7 @@ section{padding:56px 0}
 .points .cards{gap:10px}.points .card{padding:18px 14px}.points .card b{font-size:.9rem}.points .card p{font-size:.78rem}.points .no{top:10px;right:12px;font-size:1.1rem}.points .card .ic{width:36px;height:36px}
 .faq details{padding:0 16px}.faq summary{font-size:.92rem}
 }
+.demo{display:block;text-align:center;text-decoration:none;background:#fff;border-top:1px solid rgba(0,0,0,.12);padding:22px 20px;color:var(--main)}.demo b{display:block;text-decoration:underline;text-underline-offset:4px}.demo span{font-size:.8rem;color:var(--text);opacity:.8}
 /* 流れる写真の帯（strip） */
 .strip{--g:14px;padding:0 0 88px;overflow:hidden;background:var(--bg)}.strip .track{display:flex;gap:14px;width:max-content}
 .strip .set{display:flex;gap:14px}.strip img{height:240px;width:auto;border-radius:16px;display:block}
@@ -240,6 +242,9 @@ section.tp{padding:56px 0;background:#fff}section.tp.tp-t{background:var(--bg)}.
 .price-list .item a.go{font-size:.78rem}
 .tp-table{width:100%;max-width:760px;border-collapse:collapse;table-layout:fixed;font-size:.92rem}.tp-table th,.tp-table td{padding:14px 10px;border-bottom:1px solid rgba(0,0,0,.12);text-align:center;line-height:1.6}.tp-table tbody th{text-align:left;font-size:.85rem}.tp-table th:first-child{width:24%}.tp-table thead th:last-child{background:var(--main);color:#fff;border-radius:12px 12px 0 0}.tp-table td:last-child{background:var(--bg);font-weight:700}
 @media(max-width:760px){.tp-table{font-size:.82rem}.tp-table th,.tp-table td{padding:12px 5px}.tp-table tbody th{font-size:.76rem}.tp-table th:first-child{width:20%}}
+.tp-in{display:grid;grid-template-columns:1fr;gap:32px;align-items:center}.tp-img{position:relative;overflow:hidden;border-radius:20px;aspect-ratio:1/1}.tp-img img,.tp-img video.lz{width:100%;height:100%;object-fit:cover;object-position:50% 22%;display:block}
+@media(min-width:900px){.tp-in:has(.tp-img){grid-template-columns:1.15fr 1fr;gap:56px}}
+.tp-au{display:grid;grid-template-columns:88px 1fr;gap:20px;align-items:center;background:#fff;border-radius:16px;padding:20px;max-width:760px}.tp-au img{width:88px;height:88px;border-radius:50%;object-fit:cover}.tp-au span{display:block;font-size:.8rem;opacity:.75}.tp-au p{margin:6px 0 0;font-size:.92rem}
 </style>
 <script>
 document.documentElement.classList.add('js');
@@ -266,22 +271,27 @@ document.querySelectorAll('section .wrap > *').forEach(function(el){if(mv&&(el.c
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:site_name" content="hair room SAMPLE">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "hair room SAMPLE"}, {"@type": "HairSalon", "name": "hair room SAMPLE", "priceRange": "¥4,400〜", "address": {"@type": "PostalAddress", "addressRegion": "東京都", "addressLocality": "○○区", "streetAddress": "○○ 1-2-3", "addressCountry": "JP"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Wednesday", "Thursday", "Friday"], "opens": "10:00", "closes": "19:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday", "Sunday"], "opens": "09:00", "closes": "18:00"}]}]}</script>
+<link rel="canonical" href="https://bulltobulldog-cloud.github.io/salon-sites/sample/">
+<meta property="og:url" content="https://bulltobulldog-cloud.github.io/salon-sites/sample/">
+<meta property="og:image" content="https://bulltobulldog-cloud.github.io/salon-sites/sample/images/hero-poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "hair room SAMPLE", "url": "https://bulltobulldog-cloud.github.io/salon-sites/sample/"}, {"@type": "HairSalon", "name": "hair room SAMPLE", "url": "https://bulltobulldog-cloud.github.io/salon-sites/sample/", "image": "https://bulltobulldog-cloud.github.io/salon-sites/sample/images/hero-poster.jpg", "priceRange": "¥4,400〜", "address": {"@type": "PostalAddress", "addressRegion": "東京都", "addressLocality": "○○区", "streetAddress": "○○ 1-2-3", "addressCountry": "JP"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Wednesday", "Thursday", "Friday"], "opens": "10:00", "closes": "19:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Saturday", "Sunday"], "opens": "09:00", "closes": "18:00"}]}]}</script>
 </head>
 <body class="mv">
 <header><div class="wrap"><a class="logo" href="index.html">hair room SAMPLE</a>
 <nav><a href="index.html#first">初めての方へ</a><a href="menu.html">メニュー・料金</a><a href="index.html#points">こだわり</a><a href="index.html#staff">スタッフ</a><a href="index.html#faq">よくある質問</a><a href="index.html#shop">オンラインショップ</a><a href="index.html#info">アクセス</a></nav>
 <div class="acts"><a class="btn" href="#"><span class="ic ic-clock"></span>Web予約</a><a class="btn line" href="#"><span class="ic ic-chat"></span>LINE</a><a class="btn ghost shop" href="#"><span class="ic ic-bag"></span>SHOP</a></div>
 <details class="mnav"><summary aria-label="メニューを開く"><i></i><i></i><i></i></summary><div><a href="index.html#first">初めての方へ</a><a href="menu.html">メニュー・料金</a><a href="index.html#points">こだわり</a><a href="index.html#staff">スタッフ</a><a href="index.html#faq">よくある質問</a><a href="index.html#shop">オンラインショップ</a><a href="index.html#info">アクセス</a></div></details></div></header>
+<main>
 
-<section class="hero" data-core="最初の画面" style="padding:0"><img class="bgimg" src="images/hero-poster.jpg" alt="カット後の白髪をドライヤーで仕上げている様子（見本）" style="object-position:58% 50%" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='"><video class="bgimg" autoplay muted loop playsinline aria-hidden="true"><source media="(max-width:760px)" src="images/hero-sp.mp4" type="video/mp4"><source src="images/hero-pc.mp4" type="video/mp4"></video>
-<div class="wrap"><p class="area">○○駅 徒歩3分（見本）</p><h1>白髪を、隠すより
+<section class="hero" data-core="最初の画面" style="padding:0"><img width="1280" height="720" fetchpriority="high" class="bgimg" src="images/hero-poster.jpg" alt="カット後の白髪をドライヤーで仕上げている様子（見本）" style="object-position:58% 50%" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='"><video class="bgimg" autoplay muted loop playsinline aria-hidden="true"><source media="(max-width:760px)" src="images/hero-sp.mp4" type="video/mp4"><source src="images/hero-pc.mp4" type="video/mp4"></video>
+<div class="wrap"><p class="area">○○駅 徒歩3分の美容室（見本）</p><h1>白髪を、隠すより
 活かす大人の美容室。</h1><p class="why">白髪の量や生え方を見て、ぼかす・活かす・染めるを一緒に決めます。</p>
 <div class="btns"><a class="btn" href="#"><span class="ic ic-clock"></span>Web予約</a><a class="btn line" href="#"><span class="ic ic-chat"></span>LINE</a></div></div></section>
 <section class="band tint first" id="first"><div class="wrap"><p class="en">For first visit</p><h2>初めての方へ</h2>
 <div class="cards"><div class="card"><span class="ic ic-yen"></span><b>料金の目安</b><span class="big">¥11,000〜</span><p>カット＋白髪ぼかしカラー</p></div><div class="card"><span class="ic ic-chat"></span><b>予約の方法</b><span class="big">Web・LINE</span><p>ページのボタンから、すぐ予約できます</p></div><div class="card"><span class="ic ic-talk"></span><b>カウンセリング</b><span class="big">施術の前に</span><p>白髪の悩みを、まずはお聞きします</p></div></div>
 <p class="offer"><b>初回特典</b>カット＋白髪ぼかしカラー ¥9,900<small>（通常 ¥11,000）</small></p></div></section>
-<section class="strip" aria-label="お店の写真"><div class="track"><div class="set"><img src="images/st1.jpg" alt="受付"><img src="images/s2.jpg" alt="白髪ぼかし"><img src="images/st2.jpg" alt="鏡と席"><img src="images/s1.jpg" alt="グレイヘア"><img src="images/st3.jpg" alt="シャンプー"><img src="images/s3.jpg" alt="ショート"><img src="images/st4.jpg" alt="席"><img src="images/s4.jpg" alt="ボブ"></div><div class="set" aria-hidden="true"><img src="images/st1.jpg" alt="受付"><img src="images/s2.jpg" alt="白髪ぼかしの仕上がり（カット＋白髪ぼかしカラー）"><img src="images/st2.jpg" alt="鏡と席"><img src="images/s1.jpg" alt="グレイヘア"><img src="images/st3.jpg" alt="シャンプー"><img src="images/s3.jpg" alt="ショートの仕上がり（カット）"><img src="images/st4.jpg" alt="席"><img src="images/s4.jpg" alt="ボブの仕上がり（カット＋髪質改善トリートメント）"></div></div></section>
+<section class="strip" aria-label="お店の写真"><div class="track"><div class="set"><img width="760" height="507" src="images/st1.jpg" alt="受付" loading="eager" fetchpriority="low"><img width="600" height="800" src="images/s2.jpg" alt="白髪ぼかし" loading="eager" fetchpriority="low"><img width="760" height="507" src="images/st2.jpg" alt="鏡と席" loading="eager" fetchpriority="low"><img width="600" height="800" src="images/s1.jpg" alt="グレイヘア" loading="eager" fetchpriority="low"><img width="760" height="507" src="images/st3.jpg" alt="シャンプー" loading="eager" fetchpriority="low"><img width="600" height="800" src="images/s3.jpg" alt="ショート" loading="eager" fetchpriority="low"><img width="760" height="507" src="images/st4.jpg" alt="席" loading="eager" fetchpriority="low"><img width="600" height="800" src="images/s4.jpg" alt="ボブ" loading="eager" fetchpriority="low"></div><div class="set" aria-hidden="true"><img width="760" height="507" src="images/st1.jpg" alt="受付" loading="eager" fetchpriority="low"><img width="600" height="800" src="images/s2.jpg" alt="白髪ぼかしの仕上がり（カット＋白髪ぼかしカラー）" loading="eager" fetchpriority="low"><img width="760" height="507" src="images/st2.jpg" alt="鏡と席" loading="eager" fetchpriority="low"><img width="600" height="800" src="images/s1.jpg" alt="グレイヘア" loading="eager" fetchpriority="low"><img width="760" height="507" src="images/st3.jpg" alt="シャンプー" loading="eager" fetchpriority="low"><img width="600" height="800" src="images/s3.jpg" alt="ショートの仕上がり（カット）" loading="eager" fetchpriority="low"><img width="760" height="507" src="images/st4.jpg" alt="席" loading="eager" fetchpriority="low"><img width="600" height="800" src="images/s4.jpg" alt="ボブの仕上がり（カット＋髪質改善トリートメント）" loading="eager" fetchpriority="low"></div></div></section>
 
 <section class="band need" id="menu" data-core="メニューの入口"><div class="wrap"><p class="en">Menu</p><h2>髪の悩みから選ぶ</h2>
 <div class="cards"><a class="card" href="shiraga-bokashi.html"><span class="ic ic-color"></span><b>白髪が
@@ -297,17 +307,17 @@ document.querySelectorAll('section .wrap > *').forEach(function(el){if(mv&&(el.c
 <section class="band points" id="points"><div class="wrap"><p class="en">Our policy</p><h2>わたしたちの4つのこだわり</h2>
 <div class="cards"><div class="card"><span class="no">01</span><span class="ic ic-talk"></span><b>施術の前に、じっくり相談</b><p>白髪の量や生え方、ふだんのお手入れを伺ってから、方法を決めます。</p></div><div class="card"><span class="no">02</span><span class="ic ic-scissors"></span><b>最初から最後まで同じ担当</b><p>カウンセリングから仕上げまで、一人のスタイリストが担当します。</p></div><div class="card"><span class="no">03</span><span class="ic ic-leaf"></span><b>髪と頭皮に合わせた薬剤選び</b><p>髪の状態や頭皮の様子を見て、使う薬剤を選びます。</p></div><div class="card"><span class="no">04</span><span class="ic ic-shield"></span><b>お直しの保証</b><p>仕上がりが気になるときは、7日以内なら無料でお直しします。</p></div></div></div></section>
 <section class="band tint gallery"><div class="wrap"><p class="en">Style</p><h2>仕上がりと、かかる時間・料金</h2>
-<div class="grid"><div><div class="ph"><img src="images/gray.jpg" alt="グレイヘア" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='"><video class="lz" src="images/gray.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span>グレイヘア</span></div><b class="q">白髪染めをやめたい</b><span class="d">カット＋グレイヘア移行サポート<br>約2時間45分／¥14,300〜</span></div><div><div class="ph"><img src="images/s2.jpg" alt="白髪ぼかし" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='"><span>白髪ぼかし</span></div><b class="q">根元がすぐ気になる</b><span class="d">カット＋白髪ぼかしカラー<br>約2時間15分／¥11,000〜</span></div><div><div class="ph"><img src="images/s3.jpg" alt="ショート" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='"><span>ショート</span></div><b class="q">朝を楽にしたい</b><span class="d">カット<br>約45分／¥4,400</span></div><div><div class="ph"><img src="images/s4.jpg" alt="ボブ" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='"><span>ボブ</span></div><b class="q">広がりをおさえたい</b><span class="d">カット＋髪質改善トリートメント<br>約1時間45分／¥9,900〜</span></div></div><p class="note">※写真はイメージです。時間と料金は見本です。</p></div></section>
+<div class="grid"><div><div class="ph"><img width="540" height="720" loading="lazy" src="images/gray.jpg" alt="グレイヘア" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='"><video class="lz" src="images/gray.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span>グレイヘア</span></div><b class="q">白髪染めをやめたい</b><span class="d">カット＋グレイヘア移行サポート<br>約2時間45分／¥14,300〜</span></div><div><div class="ph"><img width="600" height="800" loading="lazy" src="images/s2.jpg" alt="白髪ぼかし" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='"><span>白髪ぼかし</span></div><b class="q">根元がすぐ気になる</b><span class="d">カット＋白髪ぼかしカラー<br>約2時間15分／¥11,000〜</span></div><div><div class="ph"><img width="600" height="800" loading="lazy" src="images/s3.jpg" alt="ショート" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='"><span>ショート</span></div><b class="q">朝を楽にしたい</b><span class="d">カット<br>約45分／¥4,400</span></div><div><div class="ph"><img width="600" height="800" loading="lazy" src="images/s4.jpg" alt="ボブ" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='"><span>ボブ</span></div><b class="q">広がりをおさえたい</b><span class="d">カット＋髪質改善トリートメント<br>約1時間45分／¥9,900〜</span></div></div><p class="note">※写真はイメージです。時間と料金は見本です。</p></div></section>
 
 <section class="band staff" id="staff"><div class="wrap"><p class="en">Stylist</p><h2>スタイリスト</h2>
-<div class="cards"><div class="card"><div class="photo"><img src="images/staff1.jpg" alt="OWNER STYLIST 山田 花子（見本）" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='"></div><div class="tx"><span class="role">OWNER STYLIST</span><p class="name">山田 花子（見本）</p>
-<div class="tags"><span>白髪ぼかし</span><span>ショート</span></div><p class="msg">白髪の悩みは、人それぞれ。生え方を見て、一番楽な方法を一緒に考えます。</p><a class="btn ghost" href="#">指名して予約</a></div></div><div class="card"><div class="photo"><img src="images/staff2.jpg" alt="STYLIST 佐藤 太郎（見本）" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='"></div><div class="tx"><span class="role">STYLIST</span><p class="name">佐藤 太郎（見本）</p>
+<div class="cards"><div class="card"><div class="photo"><img width="700" height="700" loading="lazy" src="images/staff1.jpg" alt="OWNER STYLIST 山田 花子（見本）" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='"></div><div class="tx"><span class="role">OWNER STYLIST</span><p class="name">山田 花子（見本）</p>
+<div class="tags"><span>白髪ぼかし</span><span>ショート</span></div><p class="msg">白髪の悩みは、人それぞれ。生え方を見て、一番楽な方法を一緒に考えます。</p><a class="btn ghost" href="#">指名して予約</a></div></div><div class="card"><div class="photo"><img width="700" height="700" loading="lazy" src="images/staff2.jpg" alt="STYLIST 佐藤 太郎（見本）" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='"></div><div class="tx"><span class="role">STYLIST</span><p class="name">佐藤 太郎（見本）</p>
 <div class="tags"><span>グレイヘア</span><span>メンズ</span></div><p class="msg">染めない選択も大歓迎です。移行中の不安も、気軽にご相談ください。</p><a class="btn ghost" href="#">指名して予約</a></div></div></div></div></section>
 <section class="band tint space" id="space"><div class="wrap"><p class="en">Space</p><h2>席の間が広い、静かな店内</h2><p class="lead">となりを気にせず、髪のことをゆっくり相談できます。</p>
-<div class="grid"><div><img src="images/space1.jpg" alt="席の様子" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='"></div><div><img src="images/wash.jpg" alt="シャンプーの様子" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='"><video class="lz" src="images/wash.mp4" muted loop playsinline preload="none" aria-hidden="true"></video></div><div><img src="images/space3.jpg" alt="鏡と椅子" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='"></div></div><div class="tags"><span>全4席</span><span>フルフラットのシャンプー台</span><span>お子さま連れOK</span></div></div></section>
+<div class="grid"><div><img width="1200" height="800" loading="lazy" src="images/space1.jpg" alt="席の様子" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='"></div><div><img width="720" height="406" loading="lazy" src="images/wash.jpg" alt="シャンプーの様子" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='"><video class="lz" src="images/wash.mp4" muted loop playsinline preload="none" aria-hidden="true"></video></div><div><img width="1200" height="800" loading="lazy" src="images/space3.jpg" alt="鏡と椅子" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='"></div></div><div class="tags"><span>全4席</span><span>フルフラットのシャンプー台</span><span>お子さま連れOK</span></div></div></section>
 <section class="band flow" id="flow"><div class="wrap"><p class="en">Flow</p><h2>ご来店の流れ</h2>
 <ol><li><b>予約する</b><p>Webか、LINEから。メニューに迷ったら「相談して決めたい」でOKです。</p></li><li><b>カウンセリング</b><p>白髪の量や生え方を見て、方法・時間・料金を先にお伝えします。</p></li><li><b>施術</b><p>最初から最後まで、同じスタイリストが担当します。</p></li><li><b>仕上げとお手入れ</b><p>家での乾かし方と、次に来る時期の目安をお伝えします。</p></li></ol></div></section>
-<section class="band tint shop" id="shop"><div class="wrap"><div class="box"><div class="img"><img src="images/product.jpg" alt="オリジナル シャンプー（見本）" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='"></div>
+<section class="band tint shop" id="shop"><div class="wrap"><div class="box"><div class="img"><img width="900" height="900" loading="lazy" src="images/product.jpg" alt="オリジナル シャンプー（見本）" onerror="this.onerror=null;this.src='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=='"></div>
 <div><p class="en">Online shop</p><h2>おうちでも、同じケアを。</h2><p>サロンで使っているシャンプーを、オンラインショップ（BASE）で購入できます。</p><p class="price">オリジナル シャンプー（見本）　¥3,300（税込）</p>
 <a class="btn" href="#"><span class="ic ic-bag"></span>BASEで購入する</a></div></div></div></section>
 <section class="band faq" id="faq"><div class="wrap"><p class="en">Q&amp;A</p><h2>よくある質問</h2>
@@ -324,6 +334,7 @@ document.querySelectorAll('section .wrap > *').forEach(function(el){if(mv&&(el.c
 <section class="last"><div class="wrap"><p class="en" style="color:rgba(255,255,255,.7)">Reserve</p><h2>白髪の悩み、まずは相談から。</h2><p>LINEから、気軽にご相談ください。</p>
 <div class="btns"><a class="btn ghost" href="#">Web予約</a><a class="btn line" href="#">LINEで友だち追加</a></div></div></section>
 
-<footer>hair room SAMPLE　東京都○○区○○ 1-2-3（見本）<br>&copy; 2026 hair room SAMPLE</footer>
+</main>
+<a class="demo" href="seo-guide.html"><b>この見本に入っているSEO対策を見る</b><span>SEO対策：Googleなどの検索で見つけてもらうための工夫</span></a><footer>hair room SAMPLE　東京都○○区○○ 1-2-3（見本）<br>&copy; 2026 hair room SAMPLE</footer>
 <div class="bar"><a class="btn" href="#"><span class="ic ic-clock"></span>Web予約</a><a class="btn line" href="#"><span class="ic ic-chat"></span>LINE</a></div>
 </body></html>

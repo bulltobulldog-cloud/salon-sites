@@ -3,17 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>メニューと料金｜hair room SAMPLE（見本）</title>
+<title>○○駅の美容室のメニューと料金｜hair room SAMPLE（見本）</title>
 <meta name="description" content="カット、白髪ぼかしカラー、髪質改善トリートメントなどの料金と、かかる時間の目安です（見本）。">
+<link rel="icon" href="images/icon.svg">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Serif+JP:wght@500&display=swap" rel="stylesheet">
-<style>
-:root{--main:#3f5a52;--accent:#a7b8a8;--bg:#f3f5f1;--text:#26302c}
+<style>:where(img[height]){height:auto}
+:root{--soft:color-mix(in srgb,var(--main) 82%,#fff);--main:#3f5a52;--accent:#a7b8a8;--bg:#f3f5f1;--text:#26302c}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:120px}
 body{margin:0;background:#fff;color:var(--text);font-family:"Noto Sans JP","Hiragino Sans",sans-serif;line-height:1.85;letter-spacing:.03em}
 img{max-width:100%;display:block}a{color:inherit}
 .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
 section{padding:88px 0}section.tint{background:var(--bg)}
-.en{font-size:.72rem;letter-spacing:.3em;color:var(--accent);text-transform:uppercase;margin:0}
+.en{font-size:.72rem;letter-spacing:.3em;color:var(--soft);text-transform:uppercase;margin:0}
 h2{font-family:"Noto Serif JP",serif;font-weight:500;font-size:clamp(1.5rem,3.4vw,2.1rem);line-height:1.5;margin:.3em 0 .9em;white-space:pre-line}
 .btn{display:inline-flex;align-items:center;gap:8px;background:var(--main);color:#fff;text-decoration:none;padding:12px 26px;border-radius:999px;font-weight:700;font-size:.9rem}
 .btn.line{background:#06c755}.btn.ghost{background:#fff;color:var(--main);border:1px solid var(--main)}
@@ -55,7 +56,7 @@ header .mnav{display:block}.mnav summary{list-style:none;cursor:pointer;width:44
 /* こだわり（美容室の自社HPで多い「◯つのこだわり」） */
 .points .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .points .card{border:1px solid rgba(0,0,0,.08);border-radius:20px;padding:24px 20px;position:relative}
-.points .no{position:absolute;top:14px;right:18px;font-family:"Noto Serif JP",serif;color:var(--accent);font-size:1.4rem}
+.points .no{position:absolute;top:14px;right:18px;font-family:"Noto Serif JP",serif;color:var(--soft);font-size:1.4rem}
 .points .card .ic{width:44px;height:44px;margin-bottom:8px}
 .points .card b{display:block;font-size:1rem;line-height:1.5;margin-bottom:6px}.points .card p{margin:0;font-size:.85rem}
 @media(max-width:900px){.points .cards{grid-template-columns:repeat(2,1fr)}}
@@ -64,7 +65,7 @@ header .mnav{display:block}.mnav summary{list-style:none;cursor:pointer;width:44
 .faq details{background:#fff;border-radius:14px;margin-bottom:10px;padding:0 20px}
 .faq summary{cursor:pointer;list-style:none;padding:16px 28px 16px 0;font-weight:700;position:relative}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::before{content:"Q";color:var(--accent);font-family:"Noto Serif JP",serif;margin-right:10px}
+.faq summary::before{content:"Q";color:var(--soft);font-family:"Noto Serif JP",serif;margin-right:10px}
 .faq summary::after{content:"+";position:absolute;right:0;top:14px;font-size:1.3rem;color:var(--main)}
 .faq details[open] summary::after{content:"−"}
 .faq details p{margin:0;padding:0 0 18px;font-size:.9rem}
@@ -83,7 +84,7 @@ header .mnav{display:block}.mnav summary{list-style:none;cursor:pointer;width:44
 .staff .card{background:#fff;border-radius:20px;overflow:hidden}
 .staff .photo{aspect-ratio:1/1;background:linear-gradient(135deg,var(--accent),var(--main))}
 .staff .photo img{width:100%;height:100%;object-fit:cover}
-.staff .tx{padding:18px 20px 22px}.staff .role{font-size:.75rem;color:var(--accent);letter-spacing:.15em}
+.staff .tx{padding:18px 20px 22px}.staff .role{font-size:.75rem;color:var(--soft);letter-spacing:.15em}
 .staff .name{font-family:"Noto Serif JP",serif;font-size:1.2rem;margin:.1em 0 .4em}
 .staff .tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}.staff .tags span{background:var(--bg);border-radius:999px;padding:2px 10px;font-size:.75rem}
 .staff .msg{font-size:.85rem;margin:0 0 14px}
@@ -138,7 +139,7 @@ header .mnav{display:block}.mnav summary{list-style:none;cursor:pointer;width:44
 /* 8 店舗情報（ブルーボトル） */
 .info .grid{display:grid;grid-template-columns:1fr 1fr;gap:32px}
 .info .row{display:flex;gap:14px;padding:14px 0;border-top:1px solid rgba(0,0,0,.1)}
-.info .row .ic{width:28px;height:28px;margin-top:2px}.info .row b{display:block;font-size:.8rem;color:var(--accent)}
+.info .row .ic{width:28px;height:28px;margin-top:2px}.info .row b{display:block;font-size:.8rem;color:var(--soft)}
 .info .map{border-radius:20px;overflow:hidden;min-height:300px;background:var(--bg)}
 .info .map iframe{width:100%;height:100%;min-height:300px;border:0}
 .info .grid>div:only-child{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
@@ -173,6 +174,7 @@ section{padding:56px 0}
 .points .cards{gap:10px}.points .card{padding:18px 14px}.points .card b{font-size:.9rem}.points .card p{font-size:.78rem}.points .no{top:10px;right:12px;font-size:1.1rem}.points .card .ic{width:36px;height:36px}
 .faq details{padding:0 16px}.faq summary{font-size:.92rem}
 }
+.demo{display:block;text-align:center;text-decoration:none;background:#fff;border-top:1px solid rgba(0,0,0,.12);padding:22px 20px;color:var(--main)}.demo b{display:block;text-decoration:underline;text-underline-offset:4px}.demo span{font-size:.8rem;color:var(--text);opacity:.8}
 /* 流れる写真の帯（strip） */
 .strip{--g:14px;padding:0 0 88px;overflow:hidden;background:var(--bg)}.strip .track{display:flex;gap:14px;width:max-content}
 .strip .set{display:flex;gap:14px}.strip img{height:240px;width:auto;border-radius:16px;display:block}
@@ -247,23 +249,30 @@ im[nx].style.animation='none';im[nx].offsetWidth;im[nx].style.animation='';if(nx
 document.querySelectorAll('section .wrap > *').forEach(function(el){if(mv&&(el.closest('.hero')||el.matches('.cards,.grid,ol,table')))return;el.classList.add('fx');io.observe(el)});});
 </script>
 <meta name="robots" content="noindex">
-<meta property="og:title" content="メニューと料金｜hair room SAMPLE（見本）">
+<meta property="og:title" content="○○駅の美容室のメニューと料金｜hair room SAMPLE（見本）">
 <meta property="og:description" content="カット、白髪ぼかしカラー、髪質改善トリートメントなどの料金と、かかる時間の目安です（見本）。">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:site_name" content="hair room SAMPLE">
+<link rel="canonical" href="https://bulltobulldog-cloud.github.io/salon-sites/sample/menu.html">
+<meta property="og:url" content="https://bulltobulldog-cloud.github.io/salon-sites/sample/menu.html">
+<meta property="og:image" content="https://bulltobulldog-cloud.github.io/salon-sites/sample/images/hero-poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "hair room SAMPLE", "item": "https://bulltobulldog-cloud.github.io/salon-sites/sample/"}, {"@type": "ListItem", "position": 2, "name": "○○駅の美容室のメニューと料金", "item": "https://bulltobulldog-cloud.github.io/salon-sites/sample/menu.html"}]}]}</script>
 </head>
 <body class="mv">
 <header><div class="wrap"><a class="logo" href="index.html">hair room SAMPLE</a>
 <nav><a href="index.html#first">初めての方へ</a><a href="menu.html">メニュー・料金</a><a href="index.html#points">こだわり</a><a href="index.html#staff">スタッフ</a><a href="index.html#faq">よくある質問</a><a href="index.html#shop">オンラインショップ</a><a href="index.html#info">アクセス</a></nav>
 <div class="acts"><a class="btn" href="#"><span class="ic ic-clock"></span>Web予約</a><a class="btn line" href="#"><span class="ic ic-chat"></span>LINE</a><a class="btn ghost shop" href="#"><span class="ic ic-bag"></span>SHOP</a></div>
 <details class="mnav"><summary aria-label="メニューを開く"><i></i><i></i><i></i></summary><div><a href="index.html#first">初めての方へ</a><a href="menu.html">メニュー・料金</a><a href="index.html#points">こだわり</a><a href="index.html#staff">スタッフ</a><a href="index.html#faq">よくある質問</a><a href="index.html#shop">オンラインショップ</a><a href="index.html#info">アクセス</a></div></details></div></header>
+<main>
 
 <section class="price-list"><div class="wrap"><p class="en">Menu &amp; Price</p><h2>メニューと料金</h2>
 <p class="pick"><b>メニューに迷ったら</b>「カット＋白髪ぼかしカラー」でご予約ください。髪の状態を見て、当日に変えることもできます。</p>
 <div class="cat"><h3><span class="ic ic-scissors"></span>カット</h3><div class="item"><div>カット<small>シャンプー・ブロー込み</small><em>目安 約45分</em></div><span class="p">¥4,400</span></div><div class="item"><div>前髪カット<small></small></div><span class="p">¥1,100</span></div></div><div class="cat"><h3><span class="ic ic-color"></span>カラー</h3><div class="item"><div>白髪ぼかしカラー<small>根元から全体を明るくなじませる</small><em>目安 約90分</em><br><a class="go" href="shiraga-bokashi.html">くわしく見る</a></div><span class="p">¥6,600〜</span></div><div class="item"><div>グレイヘア移行サポート<small>ハイライトで白髪との境目をぼかす</small><em>目安 約2時間</em><br><a class="go" href="gray-hair.html">くわしく見る</a></div><span class="p">¥9,900〜</span></div><div class="item"><div>リタッチ（根元のみ）<small></small><em>目安 約60分</em></div><span class="p">¥4,950</span></div></div><div class="cat"><h3><span class="ic ic-curl"></span>トリートメント</h3><div class="item"><div>髪質改善トリートメント<small>うねり・パサつきに</small><em>目安 約60分</em><br><a class="go" href="kamishitsu.html">くわしく見る</a></div><span class="p">¥5,500〜</span></div></div><div class="cat"><h3><span class="ic ic-spa"></span>ヘッドスパ</h3><div class="item"><div>ヘッドスパ 30分<small>頭皮の汚れを落として、すっきり</small></div><span class="p">¥4,400</span></div></div>
 <p class="note">※料金はすべて税込・見本です。</p></div></section>
 <section class="last"><div class="wrap"><h2>白髪の悩み、まずは相談から。</h2><div class="btns"><a class="btn ghost" href="#">Web予約</a></div></div></section>
-<footer>hair room SAMPLE　東京都○○区○○ 1-2-3（見本）<br>&copy; 2026 hair room SAMPLE</footer>
+</main>
+<a class="demo" href="seo-guide.html"><b>この見本に入っているSEO対策を見る</b><span>SEO対策：Googleなどの検索で見つけてもらうための工夫</span></a><footer>hair room SAMPLE　東京都○○区○○ 1-2-3（見本）<br>&copy; 2026 hair room SAMPLE</footer>
 <div class="bar"><a class="btn" href="#"><span class="ic ic-clock"></span>Web予約</a><a class="btn line" href="#"><span class="ic ic-chat"></span>LINE</a></div>
 </body></html>
