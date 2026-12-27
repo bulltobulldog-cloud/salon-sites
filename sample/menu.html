@@ -23,9 +23,15 @@ h2{font-family:"Noto Serif JP",serif;font-weight:500;font-size:clamp(1.5rem,3.4v
 header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.95);backdrop-filter:blur(6px);border-bottom:1px solid rgba(0,0,0,.06)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:10px}
 header .logo{font-family:"Noto Serif JP",serif;font-size:1.15rem;letter-spacing:.12em;text-decoration:none;white-space:nowrap}
-header nav{display:flex;gap:18px;font-size:.82rem}header nav a{text-decoration:none}
+header .wrap{max-width:1240px}header nav{display:flex;gap:18px;font-size:.82rem}header nav a{text-decoration:none;white-space:nowrap}
 header .acts{display:flex;gap:8px}header .acts .btn{padding:8px 16px;font-size:.8rem}
-@media(max-width:860px){header nav{display:none}header .acts{display:none}}
+header .mnav{display:none}
+@media(max-width:860px){header .acts{display:none}}
+@media(max-width:1200px){header nav{display:none}header .acts{margin-left:auto}
+header .mnav{display:block}.mnav summary{list-style:none;cursor:pointer;width:44px;height:44px;display:flex;flex-direction:column;justify-content:center;gap:6px;padding:0 10px}
+.mnav summary::-webkit-details-marker{display:none}.mnav summary i{display:block;height:1.5px;background:var(--text)}
+.mnav div{position:absolute;left:0;right:0;top:64px;background:#fff;border-bottom:1px solid rgba(0,0,0,.1);box-shadow:0 12px 24px rgba(0,0,0,.08);padding:6px 20px 14px}
+.mnav div a{display:block;padding:13px 0;text-decoration:none;font-size:.95rem;border-bottom:1px solid rgba(0,0,0,.07)}}
 .bar{display:none}
 @media(max-width:860px){.bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:#fff;border-top:1px solid rgba(0,0,0,.08);padding:8px;gap:8px}.bar .btn{flex:1;justify-content:center;padding:12px 6px}body{padding-bottom:66px}}
 /* 1 写真＋選ばれる理由 */
@@ -82,13 +88,45 @@ header .acts{display:flex;gap:8px}header .acts .btn{padding:8px 16px;font-size:.
 .staff .name{font-family:"Noto Serif JP",serif;font-size:1.2rem;margin:.1em 0 .4em}
 .staff .tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}.staff .tags span{background:var(--bg);border-radius:999px;padding:2px 10px;font-size:.75rem}
 .staff .msg{font-size:.85rem;margin:0 0 14px}
+.band:not(.tint).staff .tags span{background:#fff}
+@media(min-width:900px){.staff .cards{grid-template-columns:repeat(auto-fill,minmax(440px,1fr))}.staff .card{display:grid;grid-template-columns:44% 1fr;align-items:center}.staff .photo{aspect-ratio:auto;height:100%;min-height:270px}}
 /* 5 スタイル写真 */
 .gallery .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
-.gallery .grid div{aspect-ratio:3/4;border-radius:14px;overflow:hidden;position:relative;background:linear-gradient(160deg,var(--bg),var(--accent))}
-.gallery .grid div:nth-child(even){background:linear-gradient(160deg,var(--accent),var(--main))}
+.gallery .ph{aspect-ratio:3/4;border-radius:14px;overflow:hidden;position:relative;background:linear-gradient(160deg,var(--bg),var(--accent))}
 .gallery .grid img{width:100%;height:100%;object-fit:cover}
-.gallery .grid span{position:absolute;left:10px;bottom:10px;background:rgba(255,255,255,.9);border-radius:999px;padding:2px 10px;font-size:.75rem}
-@media(max-width:760px){.gallery .grid{grid-template-columns:repeat(2,1fr)}}
+.gallery .ph span{position:absolute;left:10px;bottom:10px;background:rgba(255,255,255,.9);border-radius:999px;padding:2px 10px;font-size:.75rem}
+.gallery .q{display:block;font-weight:700;font-size:.9rem;line-height:1.55;margin:12px 0 4px}.gallery .d{display:block;font-size:.78rem;line-height:1.7;opacity:.8}
+@media(max-width:760px){.gallery .grid{grid-template-columns:repeat(2,1fr);gap:20px 12px}}
+/* お悩みの問いかけ */
+.worries ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 24px}
+.worries li{padding:12px 0 12px 34px;border-bottom:1px solid rgba(0,0,0,.1);position:relative}
+.worries li::before{content:"";position:absolute;left:4px;top:19px;width:14px;height:8px;border-left:2px solid var(--main);border-bottom:2px solid var(--main);transform:rotate(-45deg)}
+.worries .ans{margin:26px 0 0;font-family:"Noto Serif JP",serif;font-size:1.15rem;color:var(--main)}
+@media(max-width:760px){.worries ul{grid-template-columns:1fr;gap:0}}
+/* ちがいの比べ表 */
+.compare table{width:100%;border-collapse:separate;border-spacing:0;font-size:.95rem;table-layout:fixed}
+.compare th,.compare td{padding:16px 14px;text-align:center;border-bottom:1px solid rgba(0,0,0,.1);line-height:1.6}
+.compare tbody th{width:24%;font-size:.85rem;font-weight:700;text-align:left}.compare thead th:first-child{width:24%}
+.compare thead th{font-family:"Noto Serif JP",serif;font-weight:500;font-size:1.1rem}
+.compare .us{background:#fff;color:var(--main);font-weight:700;border-left:2px solid var(--main);border-right:2px solid var(--main)}
+.compare thead .us{background:var(--main);color:#fff;border-radius:14px 14px 0 0}.compare tbody tr:last-child .us{border-bottom:2px solid var(--main);border-radius:0 0 14px 14px}
+@media(max-width:760px){.compare table{font-size:.82rem}.compare th,.compare td{padding:13px 7px}.compare thead th{font-size:.92rem}.compare tbody th{font-size:.76rem}}
+/* 店内 */
+.space .grid{display:grid;grid-template-columns:1.6fr 1fr;grid-template-rows:1fr 1fr;gap:12px}
+.space .grid div{border-radius:18px;overflow:hidden;aspect-ratio:16/10;background:var(--bg)}.space .grid div:first-child{grid-row:span 2;aspect-ratio:auto}
+.space img{width:100%;height:100%;object-fit:cover}.space .lead{max-width:640px;margin:-.6em 0 24px}
+.space .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.space .tags span{border:1px solid var(--accent);border-radius:999px;padding:3px 14px;font-size:.8rem}
+@media(max-width:760px){.space .grid{grid-template-columns:1fr 1fr;grid-template-rows:auto}.space .grid div:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:16/10}.space .grid div{aspect-ratio:1/1}}
+/* ご来店の流れ */
+.flow ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:f}
+.flow li{counter-increment:f;border-top:2px solid var(--main);padding-top:16px}
+.flow li::before{content:counter(f);font-family:"Noto Serif JP",serif;font-size:1.6rem;color:var(--main);line-height:1}
+.flow b{display:block;margin:6px 0 4px}.flow p{margin:0;font-size:.85rem}
+@media(max-width:760px){.flow ol{grid-template-columns:1fr;gap:0}.flow li{display:grid;grid-template-columns:40px 1fr;border-top:1px solid rgba(0,0,0,.12);padding:16px 0}.flow li::before{grid-row:span 2}.flow b{margin:0 0 2px}}
+/* 店舗一覧・お知らせ・求人 */
+.stores .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}.stores a.card{display:block;text-decoration:none;border-radius:18px;padding:20px 22px}.stores small{display:block;opacity:.75;margin-top:4px}
+.news dl{margin:0;display:grid;grid-template-columns:120px 1fr}.news dt,.news dd{margin:0;padding:12px 0;border-bottom:1px solid rgba(0,0,0,.1);font-size:.9rem}.news dt{opacity:.7}
+.recruit .box{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}.recruit h2{margin-bottom:.3em}.recruit p{margin:0}
 /* 6 お客様の声 */
 .voices .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .voices .card{background:#fff;border-radius:20px;padding:24px;font-size:.9rem}.voices .who{font-size:.78rem;opacity:.7}
@@ -104,7 +142,8 @@ header .acts{display:flex;gap:8px}header .acts .btn{padding:8px 16px;font-size:.
 .info .row .ic{width:28px;height:28px;margin-top:2px}.info .row b{display:block;font-size:.8rem;color:var(--accent)}
 .info .map{border-radius:20px;overflow:hidden;min-height:300px;background:var(--bg)}
 .info .map iframe{width:100%;height:100%;min-height:300px;border:0}
-@media(max-width:760px){.info .grid{grid-template-columns:1fr}}
+.info .grid>div:only-child{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+@media(max-width:760px){.info .grid,.info .grid>div:only-child{grid-template-columns:1fr}.info .grid>div:only-child{grid-column:auto}}
 /* 9 LINEと予約 */
 .last{background:var(--main);color:#fff;text-align:center}.last h2{color:#fff}.last .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 .last .btn.ghost{background:transparent;color:#fff;border-color:#fff}
@@ -115,6 +154,9 @@ footer{background:#2b2622;color:rgba(255,255,255,.7);text-align:center;padding:3
 .price-list .item small{display:block;opacity:.7;font-size:.78rem}.price-list .item em{display:inline-block;font-style:normal;font-size:.72rem;background:var(--bg);border-radius:999px;padding:0 10px;margin-top:4px}.price-list .p{white-space:nowrap;font-weight:700}
 .note{font-size:.75rem;opacity:.7}
 .js .fx{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s ease}.js .fx.in{opacity:1;transform:none}
+/* 段の背景は build.py が交互に付ける（tint）。カードの色はそれに合わせる */
+.band .card,.band details,.band.shop .box{background:var(--bg)}.band.tint .card,.band.tint details,.band.tint.shop .box{background:#fff}
+.price-list .pick{background:var(--bg);border-radius:16px;padding:16px 20px;margin:0 0 36px;font-size:.92rem}.price-list .pick b{display:block;color:var(--main)}
 body{word-break:auto-phrase;line-break:strict}
 @media(max-width:760px){
 section{padding:56px 0}
@@ -128,7 +170,7 @@ section{padding:56px 0}
 .staff .photo{aspect-ratio:auto;height:100%;min-height:190px}
 .staff .tx{padding:14px 14px 16px}.staff .name{font-size:1.05rem}.staff .msg{font-size:.8rem}
 .shop .img{aspect-ratio:4/3}.shop .box{gap:18px}
-.first .offer{text-align:left;font-size:.88rem;padding:12px 16px}.first .offer b{display:table;margin:0 0 4px}
+.first .offer{text-align:left;font-size:.88rem;padding:12px 16px}.first .offer b{display:table;margin:0 0 4px}.first .offer small{margin-left:0}
 .points .cards{gap:10px}.points .card{padding:18px 14px}.points .card b{font-size:.9rem}.points .card p{font-size:.78rem}.points .no{top:10px;right:12px;font-size:1.1rem}.points .card .ic{width:36px;height:36px}
 .faq details{padding:0 16px}.faq summary{font-size:.92rem}
 }
@@ -164,15 +206,18 @@ section{padding:56px 0}
 <script>
 document.documentElement.classList.add('js');
 addEventListener('DOMContentLoaded',function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.mnav a').forEach(function(a){a.addEventListener('click',function(){a.closest('details').open=false})});
 document.querySelectorAll('section .wrap > *').forEach(function(el){el.classList.add('fx');io.observe(el)});});
 </script>
 </head>
 <body>
 <header><div class="wrap"><a class="logo" href="index.html">hair room SAMPLE</a>
-<nav><a href="index.html#first">初めての方へ</a><a href="index.html#menu">メニュー</a><a href="index.html#staff">スタッフ</a><a href="index.html#shop">オンラインショップ</a><a href="index.html#info">アクセス</a></nav>
-<div class="acts"><a class="btn" href="#"><span class="ic ic-clock"></span>Web予約</a><a class="btn line" href="#"><span class="ic ic-chat"></span>LINE</a><a class="btn ghost shop" href="#"><span class="ic ic-bag"></span>SHOP</a></div></div></header>
+<nav><a href="index.html#first">初めての方へ</a><a href="menu.html">メニュー・料金</a><a href="index.html#points">こだわり</a><a href="index.html#staff">スタッフ</a><a href="index.html#faq">よくある質問</a><a href="index.html#shop">オンラインショップ</a><a href="index.html#info">アクセス</a></nav>
+<div class="acts"><a class="btn" href="#"><span class="ic ic-clock"></span>Web予約</a><a class="btn line" href="#"><span class="ic ic-chat"></span>LINE</a><a class="btn ghost shop" href="#"><span class="ic ic-bag"></span>SHOP</a></div>
+<details class="mnav"><summary aria-label="メニューを開く"><i></i><i></i><i></i></summary><div><a href="index.html#first">初めての方へ</a><a href="menu.html">メニュー・料金</a><a href="index.html#points">こだわり</a><a href="index.html#staff">スタッフ</a><a href="index.html#faq">よくある質問</a><a href="index.html#shop">オンラインショップ</a><a href="index.html#info">アクセス</a></div></details></div></header>
 
 <section class="price-list"><div class="wrap"><p class="en">Menu &amp; Price</p><h2>メニューと料金</h2>
+<p class="pick"><b>メニューに迷ったら</b>「カット＋白髪ぼかしカラー」でご予約ください。髪の状態を見て、当日に変えることもできます。</p>
 <div class="cat"><h3><span class="ic ic-scissors"></span>カット</h3><div class="item"><div>カット<small>シャンプー・ブロー込み</small><em>目安 約45分</em></div><span class="p">¥4,400</span></div><div class="item"><div>前髪カット<small></small></div><span class="p">¥1,100</span></div></div><div class="cat"><h3><span class="ic ic-color"></span>カラー</h3><div class="item"><div>白髪ぼかしカラー<small>根元から全体を明るくなじませる</small><em>目安 約90分</em></div><span class="p">¥6,600〜</span></div><div class="item"><div>グレイヘア移行サポート<small>ハイライトで白髪との境目をぼかす</small><em>目安 約2時間</em></div><span class="p">¥9,900〜</span></div><div class="item"><div>リタッチ（根元のみ）<small></small><em>目安 約60分</em></div><span class="p">¥4,950</span></div></div><div class="cat"><h3><span class="ic ic-curl"></span>トリートメント</h3><div class="item"><div>髪質改善トリートメント<small>うねり・パサつきに</small><em>目安 約60分</em></div><span class="p">¥5,500〜</span></div></div><div class="cat"><h3><span class="ic ic-spa"></span>ヘッドスパ</h3><div class="item"><div>ヘッドスパ 30分<small>頭皮の汚れを落として、すっきり</small></div><span class="p">¥4,400</span></div></div>
 <p class="note">※料金はすべて税込・見本です。</p></div></section>
 <section class="last"><div class="wrap"><h2>白髪の悩み、まずは相談から。</h2><div class="btns"><a class="btn ghost" href="#">Web予約</a></div></div></section>
