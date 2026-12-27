@@ -1,11 +1,10 @@
 <!doctype html>
 <html lang="ja">
 <head>
-<meta name="robots" content="noindex">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>メニューと料金｜hair room SAMPLE（見本）</title>
-<meta name="description" content="白髪を隠すだけでなく、活かす。大人のための美容室（見本）。">
+<meta name="description" content="カット、白髪ぼかしカラー、髪質改善トリートメントなどの料金と、かかる時間の目安です（見本）。">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Noto+Serif+JP:wght@500&display=swap" rel="stylesheet">
 <style>
 :root{--main:#3f5a52;--accent:#a7b8a8;--bg:#f3f5f1;--text:#26302c}
@@ -37,7 +36,7 @@ header .mnav{display:block}.mnav summary{list-style:none;cursor:pointer;width:44
 /* 1 写真＋選ばれる理由 */
 .hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;color:#fff;background:linear-gradient(135deg,var(--main),var(--accent))}
 .hero img.bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15),rgba(0,0,0,.68))}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.38),rgba(0,0,0,0) 65%),linear-gradient(180deg,rgba(0,0,0,.1),rgba(0,0,0,.68))}.hero .wrap>*:not(.btns){text-shadow:0 1px 14px rgba(0,0,0,.45)}
 .hero .wrap{position:relative;z-index:1;padding-bottom:64px;width:100%}
 .hero .area{font-size:.85rem;letter-spacing:.1em;opacity:.9}
 .hero h1{font-family:"Noto Serif JP",serif;font-weight:500;font-size:clamp(2rem,5.6vw,3.4rem);line-height:1.35;margin:.2em 0 .3em;white-space:pre-line}
@@ -184,6 +183,8 @@ section{padding:56px 0}
 @keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
 @keyframes sway{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
 .hero{overflow:hidden}.hero .sl{opacity:0}
+.hero video.bgimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1s ease}.hero video.on{opacity:1}
+.gallery .ph,.space .grid>div{position:relative}video.lz{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s ease}video.lz.on{opacity:1}.gallery .ph>span{z-index:1}
 .mv .hero img.bgimg{transition:opacity 1.4s ease;animation:kb 8s ease-out both}
 .mv .hero img.bgimg.off{opacity:0}.mv .hero img.sl.on{opacity:1}
 .mv .hero .wrap>*{animation:up .9s ease both}.mv .hero .area{animation-delay:.2s}.mv .hero h1{animation-delay:.4s}.mv .hero .why{animation-delay:.75s}.mv .hero .btns{animation-delay:1s}
@@ -235,13 +236,22 @@ if(mv){document.body.classList.add('js2');
 document.querySelectorAll('.cards,.gallery .grid,.space .grid,.flow ol,.compare tbody,.faq details,.info .grid>div').forEach(function(g){
 [].forEach.call(g.matches('details')?[g]:g.children,function(el,i){el.style.setProperty('--d',(i%4)*.13+'s');if(el.tagName!='TR')el.classList.add('it');io.observe(el)})});
 var still=matchMedia('(prefers-reduced-motion:reduce)').matches,h=document.querySelector('.hero'),v=h&&h.querySelector('video');
-if(v&&still){v.pause()}
+document.querySelectorAll('.hero video,video.lz').forEach(function(e){e.addEventListener('playing',function(){e.classList.add('on')});if(e.matches('.hero video')&&!e.paused&&e.readyState>2)e.classList.add('on')});
+if(v&&still){v.pause();v.remove()}
+var vo=new IntersectionObserver(function(es){es.forEach(function(e){if(still)return;if(e.isIntersecting){var q=e.target.play();if(q)q.catch(function(){})}else e.target.pause()})},{threshold:.25});
+document.querySelectorAll('.hero video,video.lz').forEach(function(e){vo.observe(e)});
 var im=h?[].slice.call(h.querySelectorAll('img.bgimg')):[];
 if(im.length>1&&!v&&!still){var n=0;setInterval(function(){if(document.hidden)return;var nx=(n+1)%im.length;if(!im[nx].complete)return;
 im[n].classList.remove('on');if(n==0)im[0].classList.add('off');
 im[nx].style.animation='none';im[nx].offsetWidth;im[nx].style.animation='';if(nx==0)im[0].classList.remove('off');else im[nx].classList.add('on');n=nx},5000)}}
 document.querySelectorAll('section .wrap > *').forEach(function(el){if(mv&&(el.closest('.hero')||el.matches('.cards,.grid,ol,table')))return;el.classList.add('fx');io.observe(el)});});
 </script>
+<meta name="robots" content="noindex">
+<meta property="og:title" content="メニューと料金｜hair room SAMPLE（見本）">
+<meta property="og:description" content="カット、白髪ぼかしカラー、髪質改善トリートメントなどの料金と、かかる時間の目安です（見本）。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="hair room SAMPLE">
 </head>
 <body class="mv">
 <header><div class="wrap"><a class="logo" href="index.html">hair room SAMPLE</a>
@@ -251,7 +261,7 @@ document.querySelectorAll('section .wrap > *').forEach(function(el){if(mv&&(el.c
 
 <section class="price-list"><div class="wrap"><p class="en">Menu &amp; Price</p><h2>メニューと料金</h2>
 <p class="pick"><b>メニューに迷ったら</b>「カット＋白髪ぼかしカラー」でご予約ください。髪の状態を見て、当日に変えることもできます。</p>
-<div class="cat"><h3><span class="ic ic-scissors"></span>カット</h3><div class="item"><div>カット<small>シャンプー・ブロー込み</small><em>目安 約45分</em></div><span class="p">¥4,400</span></div><div class="item"><div>前髪カット<small></small></div><span class="p">¥1,100</span></div></div><div class="cat"><h3><span class="ic ic-color"></span>カラー</h3><div class="item"><div>白髪ぼかしカラー<small>根元から全体を明るくなじませる</small><em>目安 約90分</em></div><span class="p">¥6,600〜</span></div><div class="item"><div>グレイヘア移行サポート<small>ハイライトで白髪との境目をぼかす</small><em>目安 約2時間</em></div><span class="p">¥9,900〜</span></div><div class="item"><div>リタッチ（根元のみ）<small></small><em>目安 約60分</em></div><span class="p">¥4,950</span></div></div><div class="cat"><h3><span class="ic ic-curl"></span>トリートメント</h3><div class="item"><div>髪質改善トリートメント<small>うねり・パサつきに</small><em>目安 約60分</em></div><span class="p">¥5,500〜</span></div></div><div class="cat"><h3><span class="ic ic-spa"></span>ヘッドスパ</h3><div class="item"><div>ヘッドスパ 30分<small>頭皮の汚れを落として、すっきり</small></div><span class="p">¥4,400</span></div></div>
+<div class="cat"><h3><span class="ic ic-scissors"></span>カット</h3><div class="item"><div>カット<small>シャンプー・ブロー込み</small><em>目安 約45分</em></div><span class="p">¥4,400</span></div><div class="item"><div>前髪カット<small></small></div><span class="p">¥1,100</span></div></div><div class="cat"><h3><span class="ic ic-color"></span>カラー</h3><div class="item"><div>白髪ぼかしカラー<small>根元から全体を明るくなじませる</small><em>目安 約90分</em><br><a class="go" href="shiraga-bokashi.html">くわしく見る</a></div><span class="p">¥6,600〜</span></div><div class="item"><div>グレイヘア移行サポート<small>ハイライトで白髪との境目をぼかす</small><em>目安 約2時間</em><br><a class="go" href="gray-hair.html">くわしく見る</a></div><span class="p">¥9,900〜</span></div><div class="item"><div>リタッチ（根元のみ）<small></small><em>目安 約60分</em></div><span class="p">¥4,950</span></div></div><div class="cat"><h3><span class="ic ic-curl"></span>トリートメント</h3><div class="item"><div>髪質改善トリートメント<small>うねり・パサつきに</small><em>目安 約60分</em><br><a class="go" href="kamishitsu.html">くわしく見る</a></div><span class="p">¥5,500〜</span></div></div><div class="cat"><h3><span class="ic ic-spa"></span>ヘッドスパ</h3><div class="item"><div>ヘッドスパ 30分<small>頭皮の汚れを落として、すっきり</small></div><span class="p">¥4,400</span></div></div>
 <p class="note">※料金はすべて税込・見本です。</p></div></section>
 <section class="last"><div class="wrap"><h2>白髪の悩み、まずは相談から。</h2><div class="btns"><a class="btn ghost" href="#">Web予約</a></div></div></section>
 <footer>hair room SAMPLE　東京都○○区○○ 1-2-3（見本）<br>&copy; 2026 hair room SAMPLE</footer>
